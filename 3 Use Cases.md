@@ -54,7 +54,7 @@ export class Restream extends Transform {
 /**
  * @typedef {Object} Rule The replacement rule.
  * @prop {RegExp} regex The regular expression.
- * @prop {(...args:string) => string} replacer The function to update input.
+ * @prop {(...args:string) => string} replacer Updates matches.
  * @typedef {import('stream').TransformOptions} TransformOptions
  */
 ```
@@ -75,6 +75,18 @@ However, there are 2 problems with that:
      * @typedef {{ regex: RegExp, replacement: function(...string): string }}
      */
     var Rule
+
+    // or, as a record type
+
+    /** @record */
+    var Rule
+    /** @type {RegExp} */
+    Rule.prototype.regex
+    /**
+     * @param {...string} var_args
+     * @returns {string}
+     */
+    Rule.prototype.replacement = function(...args) {}
     ```
 1. _Google Closure Compiler_ does not understand `@typedef {import('from').Name}` syntax. It is currently not supported, and to be able to reference types from other packages, they must have externs. So for the _TransformOptions_, we need `stream.TransformOptions` externs. To reference types from the same package but across files, _GCC_ will need types to be imported as ES6 imports (like how things were in 2018), e.g.,
     ```js
@@ -85,7 +97,7 @@ However, there are 2 problems with that:
     const fn = (rule) => {}
     ```
 1. The documentation that we wrote as _JSDoc_ type declarations has to be copied and pasted into the `README.md` file manually, and all tables need to be also constructed.
-1. It is not clear what interface the _Rule_ type adheres to, because _VSCode_ does not show that information:
+1. When trying to create a new _Restream_ instance, it is not clear what properties the _Rule_ type should have, because _VSCode_ does not expand that information:
     <p align="center">
       [[restream2.png|alt=VSCode does not show properties of a type.]]
     </p>
@@ -105,7 +117,7 @@ _**<a name="jsdoc-approach">JSDoc approach</a>**: Now let's refactor the code th
       The regular expression.
     </prop>
     <prop type="(...args:string) => string" name="replacement">
-      The function to update input.
+      Updates matches.
     </prop>
   </type>
 </types>
@@ -142,7 +154,7 @@ export class Restream extends Transform {
    * Sets up a transform stream that updates data using the regular expression.
    * @param {Rule} rule The replacement rule.
    * @param {RegExp} rule.regex The regular expression.
-   * @param {(...args:string) => string} rule.replacement The function used to update input.
+   * @param {(...args:string) => string} rule.replacement Updates matches.
    * @param {TransformOptions} [options] Additional options for _Transform_.
    */
   constructor(rule, options) {
@@ -157,7 +169,7 @@ export class Restream extends Transform {
  * @typedef {import('stream').TransformOptions} TransformOptions
  * @typedef {Object} Rule The replacement rule.
  * @prop {RegExp} regex The regular expression.
- * @prop {(...args:string) => string} replacement The function used to update input.
+ * @prop {(...args:string) => string} replacement Updates matches.
  */
 ```
 
@@ -167,10 +179,10 @@ From that point onward, the JSDoc documentation is managed from the separate fil
 
 __<a name="type-rule">`Rule`</a>__: The replacement rule.
 
-|       Name       |                Type                 |          Description          |
-| ---------------- | ----------------------------------- | ----------------------------- |
-| __regex*__       | <em>RegExp</em>                     | The regular expression.       |
-| __replacement*__ | <em>(...args:string) => string</em> | The function to update input. |
+|       Name       |                Type                 |       Description       |
+| ---------------- | ----------------------------------- | ----------------------- |
+| __regex*__       | <em>RegExp</em>                     | The regular expression. |
+| __replacement*__ | <em>(...args:string) => string</em> | Updates matches.        |
 
 The link to the _Rule_ type was also added to the Table of Contents, however it can be skipped if the `type` element had the `noToc` property set on it. We also added the `link` property to the `import` element to place a link to Node.JS API docs in documentation.
 
@@ -500,7 +512,7 @@ java -jar /Users/zavr/node_modules/google-closure-compiler-java/compiler.jar \
 ../../depack/externs/v8/nodejs.js
 Modules: example/restream/compat.js
 Built-ins: stream
-Running Google Closure Compiler 20190709.           
+Running Google Closure Compiler 20190709..          
 ```
 </td></tr>
 <tr><td><em>stderr</em></td></tr>
