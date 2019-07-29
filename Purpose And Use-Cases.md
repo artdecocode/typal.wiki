@@ -13,8 +13,8 @@ This page discusses 3 different approaches to managing types definitions, and sh
 ## Table Of Contents
 
 - [Table Of Contents](#table-of-contents)
-  * [Naïve approach](#naïve-approach)
-  * [JSDoc approach](#jsdoc-approach)
+- [Naïve approach](#naïve-approach)
+- [JSDoc approach](#jsdoc-approach)
 - [Closure approach](#closure-approach)
   * [Shell Command To Spawn Closure](#shell-command-to-spawn-closure)
   * [Google Closure Compiler Warnings](#google-closure-compiler-warnings)
