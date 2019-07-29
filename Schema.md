@@ -1,4 +1,13 @@
-The types can be defined according to the following schema. It consists of the `types`, `type` and `property` elements.
+The types can be defined according to the following schema. It consists of the `types`, `type`, `property` and `function` (`fn`) elements.
+
+<a name="table-of-contents"></a>
+
+- [Type](#type)
+  * [Prototype Notation](#prototype-notation)
+  * [Extends Notation](#extends-notation)
+  * [Closure Override](#closure-override)
+- [Property](#property)
+- [Import](#import)
 
 # Types
 
