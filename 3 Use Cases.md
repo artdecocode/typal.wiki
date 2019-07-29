@@ -371,8 +371,8 @@ export class Restream extends Transform {
    * Sets up a transform stream that updates data using the regular expression.
    * @param {!_restream.Rule} rule The replacement rule.
    * @param {!RegExp} rule.regex The regular expression.
-   * @param {(...args:string) => string} rule.replacement The function used to update input.
-   * @param {!stream.TransformOptions} [options] Additional options for _Transform_.
+   * @param {(...args:string) => string} rule.replacement Updates matches.
+   * @param {!stream.TransformOptions} [options] Additional _Transform_ props.
    */
   constructor(rule, options) {
     super(options)
@@ -412,7 +412,7 @@ export class Restream extends Transform {
   * @suppress {nonStandardJsDocs}
   * @typedef {Object} _restream.Rule The replacement rule.
   * @prop {!RegExp} regex The regular expression.
-  * @prop {function(...string): string} replacement The function used to update input.
+  * @prop {function(...string): string} replacement Updates matches.
   */
 ```
 </td></tr>
@@ -440,7 +440,7 @@ The imports are now also suppressed (but the change will hopefully come into eff
  */
 /**
  * @suppress {nonStandardJsDocs}
- * @typedef {!Array<!_restream.Rule>} _restream.Rules Multiple replacement rules.
+ * @typedef {!Array<!_restream.Rule>} _restream.Rules Multiple replacements.
  */
 ```
 </td></tr>
