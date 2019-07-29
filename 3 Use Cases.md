@@ -347,7 +347,7 @@ This is because the traditional JSDoc annotation is not compatible with the comp
 <tr><td>
 
 1. Annotate the nullability of our types using **!**, since there's attention to *`null`* in _GCC_, not like traditional JS.
-1. We also add the `closure` property to the `prop` elements to make them use that type instead of the traditional one. Unfortunately, there's no way to use both in code for _VSCode_ and for _GCC_, however we can still use more readable `type` descriptions when generating README documentation.
+1. We also add the `closure` property to the `prop` elements to make them use that type in source code instead of the traditional one. The more readable `type` descriptions are retained to be placed in README documentation. This just means that the `type` attribute is what will be visible in documentation if using _Documentary_, but in code, the `closure` attribute will be used when compiling in _Closure_ mode.
 1. Add the namespace, because we're going to generate externs and if there are other programs that define the _Rule_ extern, there would be a conflict between the two. Adding namespace ensures that the chances of that happening are minimal. In addition, we prefix the namespace with `_` because we'll put it in externs, and if we or people using our library called a variable `restream`, the compiler will think that its related to the extern which it is not because it's a namespace in externs, but an instance of _Restream_ in source code.
 1. Finally, add another type _Rules_ just to illustrate how to reference types across and within namespaces. Although defined in the same namespace, the properties need to give full reference to the type.
 </td></tr>
@@ -394,7 +394,7 @@ export class Restream extends Transform {
   There have to be some manual modifications to the source:
 
   - We rename the `@params` to use the namespace and make it non-nullable since it's a thing in _Closure_, i.e., if we don't do it the type of the param will actually be `(restream.Rule|null)`: `@param {_!restream.Rule} rule`;
-  - We also add the namespace to the internal module `@param {!stream.TransformOptions}`, because in _Closure_ the externs are provided for the `stream` namespace.
+  - We also add the namespace to the internal module `@param {!stream.TransformOptions}`, because in _Closure_ the externs are provided for the `stream` namespace by _Depack_.
   <hr/>
 
   The following changes are introduced automatically by _Typal_ after we started using the `--closure` mode:
