@@ -83,7 +83,7 @@ However, there are 2 problems with that:
     /** @type {RegExp} */
     Rule.prototype.regex
     /**
-     * @param {...string} var_args
+     * @param {...string} args
      * @returns {string}
      */
     Rule.prototype.replacement = function(...args) {}
