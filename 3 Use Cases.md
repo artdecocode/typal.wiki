@@ -283,26 +283,25 @@ restream/index2.js:6: WARNING - Bad type annotation. Unknown type Rule
    * @param {Rule} rule The replacement rule.
              ^
 
-restream/index2.js:8: WARNING - Bad type annotation. type not recognized due to syntax error.
-See https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler
-for more information.
-   * @param {(...args:string) => string} rule.replacement The function used to update input.
+restream/index2.js:8: WARNING - Bad type annotation. type not recognized
+                      due to syntax error.
+See https://git.io/fjS4y for more information.
+   * @param {(...args:string) => string} rule.replacement The function ...
               ^
 
-restream/index2.js:9: WARNING - Bad type annotation. Unknown type TransformOptions
+restream/index2.js:9: WARNING - Bad type annotation. Unknown type
+                      TransformOptions
    * @param {TransformOptions} [options] Additional options for _Transform_.
              ^
 
 restream/index2.js:25: WARNING - Bad type annotation. expected closing }
-See https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler
-for more information.
+See https://git.io/fjS4y for more information.
  * @typedef {import('stream').TransformOptions} TransformOptions
                    ^
 
-restream/index2.js:26: WARNING - Bad type annotation. type annotation incompatible with
-other annotations.
-See https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler
-for more information.
+restream/index2.js:26: WARNING - Bad type annotation. type annotation
+                       incompatible with other annotations.
+See https://git.io/fjS4y for more information.
  * @typedef {Object} Rule The replacement rule.
    ^
 ```
