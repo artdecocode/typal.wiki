@@ -236,10 +236,13 @@ Let's try to compile a program using _GCC_ now (using [_Depack_](https://github.
 <tr><td colspan="2">
 
 ```js
-java -jar google-closure-compiler-java/compiler.jar --compilation_level ADVANCED \
+java -jar google-closure-compiler-java/compiler.jar \
+--compilation_level ADVANCED \
 --language_out ECMASCRIPT_2017 --formatting PRETTY_PRINT \
---externs @depack/externs/v8/stream.js --externs @depack/externs/v8/events.js \
---externs @depack/externs/v8/global.js --externs @depack/externs/v8/nodejs.js \
+--externs @depack/externs/v8/stream.js \
+--externs @depack/externs/v8/events.js \
+--externs @depack/externs/v8/global.js \
+--externs @depack/externs/v8/nodejs.js \
 --module_resolution NODE --output_wrapper "#!/usr/bin/env node
 'use strict';
 const stream = require('stream');%output%" \
@@ -262,8 +265,9 @@ The command above was generated with _Depack_ call on the right, where:
   <td>
 <em>
 
-```sh
-depack example/restream/program -c -a -p
+```console
+depack example/restream/program \
+       -c -a -p
 ```
 </em>
   </td>
