@@ -54,7 +54,7 @@ export class Restream extends Transform {
 /**
  * @typedef {Object} Rule The replacement rule.
  * @prop {RegExp} regex The regular expression.
- * @prop {(...args:string) => string} replacer The function used to update input.
+ * @prop {(...args:string) => string} replacer The function to update input.
  * @typedef {import('stream').TransformOptions} TransformOptions
  */
 ```
@@ -105,7 +105,7 @@ _**<a name="jsdoc-approach">JSDoc approach</a>**: Now let's refactor the code th
       The regular expression.
     </prop>
     <prop type="(...args:string) => string" name="replacement">
-      The function used to update input.
+      The function to update input.
     </prop>
   </type>
 </types>
@@ -167,10 +167,10 @@ From that point onward, the JSDoc documentation is managed from the separate fil
 
 __<a name="type-rule">`Rule`</a>__: The replacement rule.
 
-|       Name       |                Type                 |            Description             |
-| ---------------- | ----------------------------------- | ---------------------------------- |
-| __regex*__       | <em>RegExp</em>                     | The regular expression.            |
-| __replacement*__ | <em>(...args:string) => string</em> | The function used to update input. |
+|       Name       |                Type                 |          Description          |
+| ---------------- | ----------------------------------- | ----------------------------- |
+| __regex*__       | <em>RegExp</em>                     | The regular expression.       |
+| __replacement*__ | <em>(...args:string) => string</em> | The function to update input. |
 
 The link to the _Rule_ type was also added to the Table of Contents, however it can be skipped if the `type` element had the `noToc` property set on it. We also added the `link` property to the `import` element to place a link to Node.JS API docs in documentation.
 
@@ -320,7 +320,7 @@ This is because the traditional JSDoc annotation is not compatible with the comp
     </prop>
     <prop type="(...args:string) => string"
       closure="function(...string): string" name="replacement">
-      The function used to update input.
+      The function to update input.
     </prop>
   </type>
   <type type="!Array<!_restream.Rule>" name="Rules"
