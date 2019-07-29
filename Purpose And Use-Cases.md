@@ -1,16 +1,3 @@
-<a name="table-of-contents"></a>
-
-* [Naïve approach](#naïve-approach)
-* [JSDoc approach](#jsdoc-approach)
-  * [Closure approach](#closure-approach)
-    * [Shell Command To Spawn Closure](#shell-command-to-spawn-closure)
-    * [Google Closure Compiler Warnings](#google-closure-compiler-warnings)
-    * [Closure-Compatible JSDoc](#closure-compatible-jsdoc)
-    * [Generated Externs](#generated-externs)
-    * [Result Of Compilation](#result-of-compilation)
-    * [Externs As Types](#externs-as-types)
-    * [Annotating Types](#annotating-types)
-
 The main purpose of this package is to generate _JSDoc_ annotations that are understood both by _VSCode_, and compatible with _Google Closure Compiler_ via its externs system. The project deliberately deviates from _TypeScript_ and is meant for _JavaScript_ development, and it proves that typing can be achieved perfectly well with _JSDoc_. It's idea is to store files in an XML file, and then embed them in JS and README files and externs.
 
 The solutions provided by _Typal_ are:
@@ -21,7 +8,25 @@ The solutions provided by _Typal_ are:
 1. Place types' descriptions as formatted tables in markdown (used in [_Documentary_](https://github.com/artdecocode/documentary)).
 1. Improve the DevX by increasing the visibility of functions' APIs.
 
----
+This page discusses 3 different approaches to managing types definitions, and shows how the essential developer experience can be enhanced using _Typal_.
+
+## Table Of Contents
+
+- [Table Of Contents](#table-of-contents)
+  * [Naïve approach](#naïve-approach)
+  * [JSDoc approach](#jsdoc-approach)
+- [Closure approach](#closure-approach)
+  * [Shell Command To Spawn Closure](#shell-command-to-spawn-closure)
+  * [Google Closure Compiler Warnings](#google-closure-compiler-warnings)
+  * [Closure-Compatible JSDoc](#closure-compatible-jsdoc)
+  * [Generated Externs](#generated-externs)
+  * [Result Of Compilation](#result-of-compilation)
+  * [Externs As Types](#externs-as-types)
+  * [Annotating Types](#annotating-types)
+
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/0.svg]]
+</a></p>
 
 
 The example given below will illustrate why _Typal_ is extremely useful as the tool both for plain JSDoc management and JSDoc for _Google Closure Compiler_ workflow.
@@ -96,7 +101,7 @@ However, there are 2 problems with that:
     </p>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+[[/.documentary/section-breaks/1.svg]]
 </a></p>
 
 _**<a name="jsdoc-approach">JSDoc approach</a>**: Now let's refactor the code that we have, and place the types definitions in the `types.xml` file instead of the source code:_
@@ -186,7 +191,7 @@ Another advantage, is that the `Rule` type was expanded into individual properti
 </p>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg|width=25]]
+[[/.documentary/section-breaks/2.svg]]
 </a></p>
 
 _**<a name="closure-approach">Closure approach</a>**: Finally, if we want to allow our package to be compiled as part of other packages with GCC (or compile a binary from the lib we've written), we need to make sure the JSDoc is in the format that it accepts._
