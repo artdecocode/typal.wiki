@@ -1,4 +1,4 @@
-<strong><a name="type-_typaltype">`_typal.Type`</a></strong>: A representation of a type.
+__<a name="type-type">`Type`</a>__: A representation of a type.
 <table>
  <thead><tr>
   <th>Name</th>
@@ -88,7 +88,7 @@
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>properties*</strong></td>
-  <td><em>!Array&lt;!_typal.Property&gt;</em></td>
+  <td><em>!Array&lt;!Property&gt;</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -169,7 +169,7 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>_args*</strong></td>
-  <td><em>Array&lt;!_typal.Arg&gt;</em></td>
+  <td><em>Array&lt;!Arg&gt;</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>

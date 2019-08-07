@@ -15,7 +15,7 @@ This page discusses 3 different approaches to managing types definitions, and sh
   * [Annotating Types](#annotating-types)
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg]]
+  [[/.documentary/section-breaks/0.svg]]
 </a></p>
 
 
@@ -103,7 +103,7 @@ However, there are 2 problems with that:
     </p>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg]]
+  [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
 _**<a name="jsdoc-approach">JSDoc approach</a>**: Now let's refactor the code that we have, and place the types definitions in the `types.xml` file instead of the source code:_
@@ -193,7 +193,7 @@ Another advantage, is that the `Rule` type was expanded into individual properti
 </p>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/2.svg]]
+  [[/.documentary/section-breaks/2.svg]]
 </a></p>
 
 _**<a name="closure-approach">Closure approach</a>**: Finally, if we want to allow our package to be compiled as part of other packages with GCC (or compile a binary from the lib we've written), we need to make sure the JSDoc is in the format that it accepts._
@@ -510,13 +510,14 @@ java -jar /Users/zavr/node_modules/google-closure-compiler-java/compiler.jar \
 --compilation_level ADVANCED --language_out ECMASCRIPT_2017 --formatting \
 PRETTY_PRINT --externs example/restream/externs.js --package_json_entry_names \
 module,main --entry_point example/restream/program.js --externs \
-../../depack/externs/v8/stream.js --externs ../../depack/externs/v8/events.js \
---externs ../../depack/externs/v8/global.js --externs \
-../../depack/externs/v8/global/buffer.js --externs \
-../../depack/externs/v8/nodejs.js
+../../depack/src/node_modules/@depack/externs/v8/stream.js --externs \
+../../depack/src/node_modules/@depack/externs/v8/events.js --externs \
+../../depack/src/node_modules/@depack/externs/v8/global.js --externs \
+../../depack/src/node_modules/@depack/externs/v8/global/buffer.js --externs \
+../../depack/src/node_modules/@depack/externs/v8/nodejs.js
 Modules: example/restream/compat.js
 Built-ins: stream
-Running Google Closure Compiler 20190709..          
+Running Google Closure Compiler 20190709...         
 ```
 </td></tr>
 <tr><td><em>stderr</em></td></tr>

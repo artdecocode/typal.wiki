@@ -1,4 +1,4 @@
-<strong><a name="type-_typalmethod">`_typal.Method`</a> extends `Type`</strong>: A representation of a type.
+__<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A representation of a type.">`Type`</a>__: A representation of a type.
 <table>
  <thead><tr>
   <th>Name</th>
