@@ -3,10 +3,12 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <thead><tr>
   <th>Name</th>
   <th>Type &amp; Description</th>
+  <th>Default</th>
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>name*</strong></td>
   <td><em>string</em></td>
+  <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
  <tr>
@@ -15,6 +17,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>description*</strong></td>
   <td><em>?string</em></td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -23,6 +26,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>type*</strong></td>
   <td><em>string</em></td>
+  <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
  <tr>
@@ -31,6 +35,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>hasDefault*</strong></td>
   <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -39,6 +44,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>default*</strong></td>
   <td><em>?(string | boolean | number)</em></td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -47,6 +53,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>optional*</strong></td>
   <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
  </tr>
  <tr></tr>
  <tr>

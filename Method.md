@@ -3,10 +3,12 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  <thead><tr>
   <th>Name</th>
   <th>Type &amp; Description</th>
+  <th>Default</th>
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>return*</strong></td>
   <td><em>?string</em></td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -15,6 +17,7 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  <tr>
   <td rowSpan="3" align="center"><strong>async*</strong></td>
   <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
  </tr>
  <tr></tr>
  <tr>
