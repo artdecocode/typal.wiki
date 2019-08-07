@@ -1,3 +1,5 @@
+A type is created with a simple `new Type()` call to the constructor, however to assign properties, the `fromXML` method is used from within _Typal_.
+
 __<a name="type-type">`Type`</a>__: A representation of a type.
 <table>
  <thead><tr>
@@ -105,6 +107,24 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The type's namespace, e.g., <code>_typal</code>.</td>
  </tr>
  <tr>
+  <td rowSpan="3" align="center"><ins>ns</ins></td>
+  <td><em>string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The namespace or an empty string.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>fullName</ins></td>
+  <td><em>string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The type name with the namespace is it has with one.</td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
@@ -168,12 +188,74 @@ _ns.Type.prototype.isRecord
   <td>Types <code>＠constructor</code>, <code>＠interface</code> and <code>＠record</code> can inherit properties from other types using <code>@extends</code>. <a href="https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler#extends-type">Closure Wiki</a>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>_args</ins></td>
+  <td rowSpan="3" align="center"><ins>args</ins></td>
   <td><em>Array&lt;!Arg&gt;</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
   <td>Constructors and interfaces can have arguments defined in <em>types.xml</em>, which will be parsed and stored in this property.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
+  <td><em>(allTypes: !Array&lt;!<em>typal.Type&gt;, opts: !</em>typal.ToMarkdownOptions) => void</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Converts a type to a markdown string.</td>
+ </tr>
+</table>
+__<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are there for _Documentary_ intergration as these 2 packages work together.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+  <th>Default</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><ins>narrow</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>If specified, this will return an object <code>{ props: ps, anyHaveDefault, constr }</code> for <em>Documentary</em>. Otherwise, returns a string. Semi-private API.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>flatten</ins></td>
+  <td><em>(boolean | function(string))</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Whether to follow links of referenced types. This will exclude them from printing in imports when compiling <em>README</em> documentation. If function is passed, it will be called with the name of flattened type.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>link</ins></td>
+  <td><em>(arg0) => string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>details</ins></td>
+  <td><em>!Array&lt;string&gt;</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>The list of types that should be displayed in a <code>&lt;details&gt;</code> element, with the name and description as summary, and the properties table inside.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><strong><ins>preprocessDesc*</ins></strong></td>
+  <td><em>(arg0) => string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>How to process description. <em>Documentary</em> will strip the tripple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
  </tr>
 </table>
