@@ -14,7 +14,7 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>async*</strong></td>
-  <td><em>?boolean</em></td>
+  <td><em>boolean</em></td>
  </tr>
  <tr></tr>
  <tr>
