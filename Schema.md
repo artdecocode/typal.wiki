@@ -48,7 +48,7 @@ The single root element for the XML file.
     ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
 
 ## Type
@@ -175,7 +175,7 @@ The type represents a _JSDoc_ type.
     </details>
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/1.svg|width=25]]
+  [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
 ## Property
@@ -248,7 +248,7 @@ Property Description.
 
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/2.svg]]
+  [[/.documentary/section-breaks/2.svg]]
 </a></p>
 
 ## Import
