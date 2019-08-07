@@ -26,7 +26,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>type*</strong></td>
   <td><em>string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>*</code></td>
  </tr>
  <tr></tr>
  <tr>
