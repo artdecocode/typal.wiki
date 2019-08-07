@@ -206,6 +206,7 @@ _ns.Type.prototype.isRecord
   <td>Converts a type to a markdown string.</td>
  </tr>
 </table>
+
 __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are there for _Documentary_ intergration as these 2 packages work together.
 <table>
  <thead><tr>
@@ -233,7 +234,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>link</ins></td>
-  <td><em>(arg0) => string</em></td>
+  <td><em>(arg0: string) => string</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -250,8 +251,8 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <td>The list of types that should be displayed in a <code>&lt;details&gt;</code> element, with the name and description as summary, and the properties table inside.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong><ins>preprocessDesc*</ins></strong></td>
-  <td><em>(arg0) => string</em></td>
+  <td rowSpan="3" align="center"><ins>preprocessDesc</ins></td>
+  <td><em>(arg0: string) => string</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
