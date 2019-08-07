@@ -3,7 +3,7 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <thead><tr>
   <th>Name</th>
   <th>Type &amp; Description</th>
-  <th>Default</th>
+  <th>Initial</th>
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>name</strong></td>

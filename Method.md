@@ -3,7 +3,7 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  <thead><tr>
   <th>Name</th>
   <th>Type &amp; Description</th>
-  <th>Default</th>
+  <th>Initial</th>
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><strong>return</strong></td>
