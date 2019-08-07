@@ -42,9 +42,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   <td>Whether the property has the default value.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>default*</strong></td>
+  <td rowSpan="3" align="center">default</td>
   <td><em>?(string | boolean | number)</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
