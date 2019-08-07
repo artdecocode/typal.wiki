@@ -42,7 +42,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The description of the type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">noToc</td>
+  <td rowSpan="3" align="center"><strong>noToc*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -51,7 +51,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>Whether the type should not be included in the table of contents (for <em>Documentary</em>).</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">spread</td>
+  <td rowSpan="3" align="center"><strong>spread*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -60,7 +60,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>When generating JSDoc, print all properties of the type, but loose individual property description.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">noExpand</td>
+  <td rowSpan="3" align="center"><strong>noExpand*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -69,7 +69,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>Don't print each property description.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">import</td>
+  <td rowSpan="3" align="center"><strong>import*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -105,7 +105,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The type's namespace, e.g., <code>_typal</code>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">isConstructor</td>
+  <td rowSpan="3" align="center"><strong>isConstructor*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -123,7 +123,7 @@ _ns.Type.prototype.isConstructor
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">isInterface</td>
+  <td rowSpan="3" align="center"><strong>isInterface*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -141,7 +141,7 @@ _ns.Type.prototype.isInterface
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">isRecord</td>
+  <td rowSpan="3" align="center"><strong>isRecord*</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>

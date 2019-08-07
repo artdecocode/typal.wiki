@@ -28,6 +28,7 @@ _The next externs will be generated:_
  */
 var ConfigRecord
 /**
+ *  Default `null`.
  * @type {(?string)|undefined}
  */
 ConfigRecord.prototype.test
@@ -40,6 +41,7 @@ var Config
  */
 var SomeType
 /**
+ *  Default `null`.
  * @type {?string}
  */
 SomeType.prototype.test

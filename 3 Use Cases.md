@@ -517,7 +517,7 @@ module,main --entry_point example/restream/program.js --externs \
 ../../depack/src/node_modules/@depack/externs/v8/nodejs.js
 Modules: example/restream/compat.js
 Built-ins: stream
-Running Google Closure Compiler 20190709...         
+Running Google Closure Compiler 20190709            
 ```
 </td></tr>
 <tr><td><em>stderr</em></td></tr>
