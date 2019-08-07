@@ -6,7 +6,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <th>Default</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><strong>name*</strong></td>
+  <td rowSpan="3" align="center"><strong>name</strong></td>
   <td><em>string</em></td>
   <td rowSpan="3">-</td>
  </tr>
@@ -15,7 +15,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The name of the type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>type*</strong></td>
+  <td rowSpan="3" align="center"><strong>type</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -24,7 +24,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The type of the type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>closureType*</strong></td>
+  <td rowSpan="3" align="center"><strong>closureType</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -33,7 +33,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>An overriding type for closure to generate externs, e.g., <code>function(string): boolean</code> instead of <code>(s:string) =&gt; boolean</code>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>description*</strong></td>
+  <td rowSpan="3" align="center"><strong>description</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -42,7 +42,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The description of the type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>noToc*</strong></td>
+  <td rowSpan="3" align="center"><strong>noToc</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -51,7 +51,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>Whether the type should not be included in the table of contents (for <em>Documentary</em>).</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>spread*</strong></td>
+  <td rowSpan="3" align="center"><strong>spread</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -60,7 +60,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>When generating JSDoc, print all properties of the type, but loose individual property description.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>noExpand*</strong></td>
+  <td rowSpan="3" align="center"><strong>noExpand</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -69,7 +69,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>Don't print each property description.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>import*</strong></td>
+  <td rowSpan="3" align="center"><strong>import</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -78,7 +78,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>Whether the type as an import.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>link*</strong></td>
+  <td rowSpan="3" align="center"><strong>link</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -87,7 +87,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>If the type is an import, the link to the documentation page.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>properties*</strong></td>
+  <td rowSpan="3" align="center"><strong>properties</strong></td>
   <td><em>!Array&lt;<a href="Property#type-property" title="A property of a type.">!Property</a>&gt;</em></td>
   <td rowSpan="3"><code>[]</code></td>
  </tr>
@@ -96,7 +96,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The properties of the type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>namespace*</strong></td>
+  <td rowSpan="3" align="center"><strong>namespace</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -105,7 +105,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <td>The type's namespace, e.g., <code>_typal</code>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>isConstructor*</strong></td>
+  <td rowSpan="3" align="center"><strong>isConstructor</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -123,7 +123,7 @@ _ns.Type.prototype.isConstructor
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>isInterface*</strong></td>
+  <td rowSpan="3" align="center"><strong>isInterface</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -141,7 +141,7 @@ _ns.Type.prototype.isInterface
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>isRecord*</strong></td>
+  <td rowSpan="3" align="center"><strong>isRecord</strong></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -159,7 +159,7 @@ _ns.Type.prototype.isRecord
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>extends*</strong></td>
+  <td rowSpan="3" align="center"><strong>extends</strong></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -168,7 +168,7 @@ _ns.Type.prototype.isRecord
   <td>Types <code>＠constructor</code>, <code>＠interface</code> and <code>＠record</code> can inherit properties from other types using <code>@extends</code>. <a href="https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler#extends-type">Closure Wiki</a>.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>_args*</strong></td>
+  <td rowSpan="3" align="center"><strong>_args</strong></td>
   <td><em>Array&lt;!Arg&gt;</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
