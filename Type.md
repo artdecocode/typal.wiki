@@ -17,7 +17,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>type*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -26,7 +26,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>closureType*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -35,7 +35,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>description*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -80,7 +80,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>link*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -89,7 +89,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>properties*</strong></td>
   <td><em>!Array&lt;<a href="Property#type-property" title="A property of a type.">!Property</a>&gt;</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>[]</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -98,7 +98,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr>
   <td rowSpan="3" align="center"><strong>namespace*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -161,7 +161,7 @@ _ns.Type.prototype.isRecord
  <tr>
   <td rowSpan="3" align="center"><strong>extends*</strong></td>
   <td><em>?string</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -170,7 +170,7 @@ _ns.Type.prototype.isRecord
  <tr>
   <td rowSpan="3" align="center"><strong>_args*</strong></td>
   <td><em>Array&lt;!Arg&gt;</em></td>
-  <td rowSpan="3">-</td>
+  <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
  <tr>
