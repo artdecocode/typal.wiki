@@ -1,6 +1,6 @@
 ## Help
-* [[3-Use-Cases]]
-* [[Default-&-Initial]]
+* [[3 Use Cases]]
+* [[Default And Initial]]
 
 ## API
 * [[Type]]
