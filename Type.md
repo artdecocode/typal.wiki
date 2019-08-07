@@ -198,7 +198,7 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
-  <td><em>(allTypes: !Array&lt;!<em>typal.Type&gt;, opts: !</em>typal.ToMarkdownOptions) => void</em></td>
+  <td><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ intergration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
