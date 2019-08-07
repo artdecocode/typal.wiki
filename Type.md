@@ -88,7 +88,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><strong>properties*</strong></td>
-  <td><em>!Array&lt;!Property&gt;</em></td>
+  <td><em>!Array&lt;<a href="Property#type-property" title="A property of a type.">!Property</a>&gt;</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -141,7 +141,7 @@ _ns.Type.prototype.isInterface
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center">isInterface</td>
+  <td rowSpan="3" align="center">isRecord</td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
