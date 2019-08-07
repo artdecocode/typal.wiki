@@ -45,7 +45,21 @@ var SomeType
 SomeType.prototype.test
 ```
 
-Whereas the default can be set both on records, and primitive records (`{}`), it does not really make sense to set initial on the latter since they will never have a chance to initialise the initial variable.
+Whereas the _default_ can be set both on records, and primitive records (`{}`), it does not really make sense to set _initial_ value on the latter since they will never have a chance to initialise the initial variable.
+
+The need to set _default_ arises from the fact that configs passed to functions can be assigned a default value by the function itself.
+
+```js
+/**
+ * @param {Config} conf
+ */
+export function example(conf) {
+  const { abc = 'hello' } = conf
+  console.log(abc)
+}
+```
+
+
 
 
 
