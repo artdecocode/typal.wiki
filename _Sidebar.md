@@ -1,8 +1,8 @@
-* Help
-    * [[3-Use-Cases]]
+## Help
+* [[3-Use-Cases]]
 
-* API
-    * [[Type]]
-    * [[Method]]
-    * [[Property]]
-    * [[Arg]]
+## API
+* [[Type]]
+* [[Method]]
+* [[Property]]
+* [[Arg]]
