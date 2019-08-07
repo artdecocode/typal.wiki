@@ -6,7 +6,7 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
   <th>Initial</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><strong>return</strong></td>
+  <td rowSpan="3" align="center"><ins>return</ins></td>
   <td><em>?string</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
@@ -15,7 +15,7 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
   <td>The return type of the method. Returns void if no return was specified.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><strong>async</strong></td>
+  <td rowSpan="3" align="center"><ins>async</ins></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
