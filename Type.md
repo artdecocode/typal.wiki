@@ -198,7 +198,7 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
-  <td><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for \_Documentary\_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
+  <td><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
   <td rowSpan="3">-</td>
  </tr>
  <tr></tr>
@@ -215,7 +215,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <th>Default</th>
  </tr></thead>
  <tr>
-  <td rowSpan="3" align="center"><ins>narrow</ins></td>
+  <td rowSpan="3" align="center">narrow</td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -224,7 +224,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <td>If specified, this will return an object <code>{ props: ps, anyHaveDefault, constr }</code> for <em>Documentary</em>. Otherwise, returns a string. Semi-private API.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>flatten</ins></td>
+  <td rowSpan="3" align="center">flatten</td>
   <td><em>(boolean | function(string))</em></td>
   <td rowSpan="3"><code>false</code></td>
  </tr>
@@ -233,7 +233,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <td>Whether to follow links of referenced types. This will exclude them from printing in imports when compiling <em>README</em> documentation. If function is passed, it will be called with the name of flattened type.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>link</ins></td>
+  <td rowSpan="3" align="center">link</td>
   <td><em>(arg0: string) => string</em></td>
   <td rowSpan="3">-</td>
  </tr>
@@ -242,7 +242,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <td>The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>details</ins></td>
+  <td rowSpan="3" align="center">details</td>
   <td><em>!Array&lt;string&gt;</em></td>
   <td rowSpan="3">-</td>
  </tr>
@@ -251,7 +251,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
   <td>The list of types that should be displayed in a <code>&lt;details&gt;</code> element, with the name and description as summary, and the properties table inside.</td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>preprocessDesc</ins></td>
+  <td rowSpan="3" align="center">preprocessDesc</td>
   <td><em>(arg0: string) => string</em></td>
   <td rowSpan="3">-</td>
  </tr>
