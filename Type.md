@@ -207,6 +207,12 @@ _ns.Type.prototype.isRecord
  </tr>
 </table>
 
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/0.svg]]
+</a></p>
+
+_Typal_ is closely integrated with _Documentary_. The development process of upgrading the look and feel of documentation is always in both packages at the same time. However, there is a plan to decouple them and bring all HTML template code into _Documentary_, as well as providing configurable options (e.g., `<boolean>` _underlinePropertyName_, `<boolean>` _joinDefaultWithDescription_, _etc_), skins and the ability to implement custom tables using _JSX_ components.
+
 __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are there for _Documentary_ integration as these 2 packages work together.
 <table>
  <thead><tr>
