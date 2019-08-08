@@ -7,4 +7,4 @@
 * [[Method]]
 * [[Property]]
 * [[Arg]]
-* [[Methods]]
+* [[Other Methods|API]]
