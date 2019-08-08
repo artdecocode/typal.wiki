@@ -11,15 +11,15 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
 <a name="table-of-contents"></a>
 
 - [On This Page](#on-this-page)
-  * [`getNameWithDefault(name: string, defaultValue: ?(string|boolean|number), type: string=, parentParam: string=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
-  * [`parseFile(xml: string, rootNamespace: string=): { types, imports, namespace }`](#parsefilexml-stringrootnamespace-string--types-imports-namespace-)
-    * [Root Namespace](#root-namespace)
+- [`getNameWithDefault(name: string, defaultValue: ?(string|boolean|number), type: string=, parentParam: string=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
+- [`parseFile(xml: string, rootNamespace: string=): { types, imports, namespace }`](#parsefilexml-stringrootnamespace-string--types-imports-namespace-)
+  * [Root Namespace](#root-namespace)
 
 <p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/0.svg|width=25]]
+  [[/.documentary/section-breaks/0.svg]]
 </a></p>
 
-### <code><ins>getNameWithDefault</ins>(</code><sub><br/>&nbsp;&nbsp;`name: string,`<br/>&nbsp;&nbsp;`defaultValue: ?(string|boolean|number),`<br/>&nbsp;&nbsp;`type: string=,`<br/>&nbsp;&nbsp;`parentParam: string=,`<br/></sub><code>): <i>string</i></code>
+## <code><ins>getNameWithDefault</ins>(</code><sub><br/>&nbsp;&nbsp;`name: string,`<br/>&nbsp;&nbsp;`defaultValue: ?(string|boolean|number),`<br/>&nbsp;&nbsp;`type: string=,`<br/>&nbsp;&nbsp;`parentParam: string=,`<br/></sub><code>): <i>string</i></code>
 
 Returns the name of a property with its default value, and surrounded by square brackets if default is given. If type is boolean or number, the default value is not surrounded by "". The default values are only used for _VSCode_ because _GCC_ does not use this information.
 
@@ -51,10 +51,10 @@ arg.world=27
 ```
 
 <p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/1.svg|width=25]]
+  [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
-### <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`rootNamespace: string=,`<br/></sub><code>): <i>{ types, imports, namespace }</i></code>
+## <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`rootNamespace: string=,`<br/></sub><code>): <i>{ types, imports, namespace }</i></code>
 
 Returns the string parsed into _Types_ and _Properties_.
 
@@ -199,7 +199,11 @@ _The result will contain Types and Imports:_
        args: null } ] }
 ```
 
-#### Root Namespace
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/2.svg|width=25]]
+</a></p>
+
+### Root Namespace
 
 Passing the `rootNamespace` allows to ignore the given namespace in types and properties. This can be used for compiling documentation when only single namespace is used, and readers can assume where the types come from. However, this should only be used when printing to docs, but when compiling JSDoc, the full namespaces should be used to allow integration with externs.
 
@@ -303,6 +307,3 @@ const getFile = async () => {
   Imports: [] }
 ```
 
-<p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/2.svg]]
-</a></p>
