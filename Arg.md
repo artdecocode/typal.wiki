@@ -16,7 +16,7 @@ An argument can be specified in a number of ways:
      </tr></thead>
      <tr>
       <td rowSpan="3" align="center"><ins>constructor</ins></td>
-      <td><em>(wiki: boolean) => <a href="#type-example">Example</a></em></td>
+      <td><em>new (wiki: boolean) => <a href="#type-example">Example</a></em></td>
      </tr>
      <tr></tr>
      <tr>
