@@ -8,6 +8,21 @@ An argument can be specified in a number of ways:
       </constructor>
     </types>
     ```
+    __<a name="type-example">`Example`</a>__
+    <table>
+     <thead><tr>
+      <th>Name</th>
+      <th>Type &amp; Description</th>
+     </tr></thead>
+     <tr>
+      <td rowSpan="3" align="center"><ins>constructor</ins></td>
+      <td><em>(wiki: boolean) => <a href="#type-example">Example</a></em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Constructor method.</td>
+     </tr>
+    </table>
 1. In the body of a function of a type:
     ```xml
     <types>
