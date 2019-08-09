@@ -12,7 +12,9 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  </tr>
  <tr></tr>
  <tr>
-  <td>The return type of the method. Returns void if no return was specified.</td>
+  <td>
+   The return type of the method. Returns void if no return was specified.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>async</ins></td>
@@ -21,6 +23,8 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  </tr>
  <tr></tr>
  <tr>
-  <td>If the method is async.</td>
+  <td>
+   If the method is async.
+  </td>
  </tr>
 </table>

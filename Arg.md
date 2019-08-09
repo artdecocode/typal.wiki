@@ -30,20 +30,26 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td rowSpan="3" align="center"><ins>constructor</ins></td>
       <td><em>new (wiki: boolean) => <a href="#type-example" title="Specifying arguments to a constructor of an interface.">Example</a></em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td>Constructor method.<br/>
-    <kbd><strong>wiki*</strong></kbd> <em><code>boolean</code></em>: Whether compiling a Wiki page.</td>
+      <td>
+       Constructor method.<br/>
+       <kbd><strong>wiki*</strong></kbd> <em><code>boolean</code></em>: Whether compiling a Wiki page.
+      </td>
      </tr>
      <tr>
       <td rowSpan="3" align="center"><kbd>static</kbd> <ins>upload</ins></td>
-      <td><em>(dest?: string) => !Promise&lt;void&gt;</em></td>
+      <td><em>function(string=): !Promise<?></em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td>Uploads data to the server.<br/>
-    <kbd>dest</kbd> <em><code>string</code></em> (optional): Where to upload.</td>
+      <td>
+       Uploads data to the server.<br/>
+       <kbd>dest</kbd> <em><code>string</code></em> (optional): Where to upload.
+      </td>
      </tr>
     </table>
     </details>
@@ -80,19 +86,25 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td rowSpan="3" align="center"><strong>getData*</strong></td>
       <td><em>(source: string) => !Promise&lt;{ data: string }&gt;</em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td>Requests the data from the server.<br/>
-    <kbd><strong>source*</strong></kbd> <em><code>string</code></em>: The source from which to extract.</td>
+      <td>
+       Requests the data from the server.<br/>
+       <kbd><strong>source*</strong></kbd> <em><code>string</code></em>: The source from which to extract.
+      </td>
      </tr>
      <tr>
       <td rowSpan="3" align="center"><strong>transform*</strong></td>
       <td><em>(arg0: Array&lt;string&gt;, arg1?: number) => string</em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td>Transforms given string.</td>
+      <td>
+       Transforms given string.
+      </td>
      </tr>
     </table>
     </details>
@@ -129,18 +141,24 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td rowSpan="3" align="center"><strong>lat*</strong></td>
       <td><em>number</em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td></td>
+      <td>
+       
+      </td>
      </tr>
      <tr>
       <td rowSpan="3" align="center"><strong>long*</strong></td>
       <td><em>number</em></td>
+      
      </tr>
      <tr></tr>
      <tr>
-      <td></td>
+      <td>
+       
+      </td>
      </tr>
     </table>
     </details>
@@ -165,7 +183,9 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  </tr>
  <tr></tr>
  <tr>
-  <td>The name of the argument.</td>
+  <td>
+   The name of the argument.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>type</ins></td>
@@ -174,7 +194,9 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  </tr>
  <tr></tr>
  <tr>
-  <td>The type of the argument.</td>
+  <td>
+   The type of the argument.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>optional</ins></td>
@@ -183,7 +205,9 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the argument is optional.</td>
+  <td>
+   Whether the argument is optional.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>description</ins></td>
@@ -192,7 +216,9 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  </tr>
  <tr></tr>
  <tr>
-  <td>Description of the argument.</td>
+  <td>
+   Description of the argument.
+  </td>
  </tr>
 </table>
 

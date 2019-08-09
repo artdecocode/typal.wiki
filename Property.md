@@ -12,7 +12,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The name of the property.</td>
+  <td>
+   The name of the property.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>description</ins></td>
@@ -21,7 +23,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The description of the property.</td>
+  <td>
+   The description of the property.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>type</ins></td>
@@ -30,7 +34,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The type of the property.</td>
+  <td>
+   The type of the property.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>hasDefault</ins></td>
@@ -39,7 +45,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the property has the default value.</td>
+  <td>
+   Whether the property has the default value.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>default</ins></td>
@@ -48,7 +56,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The default value of the property.</td>
+  <td>
+   The default value of the property.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>optional</ins></td>
@@ -57,7 +67,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>If the property is optional.</td>
+  <td>
+   If the property is optional.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>args</ins></td>
@@ -66,7 +78,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Function properties can have arguments specified inside of their tags.</td>
+  <td>
+   Function properties can have arguments specified inside of their tags.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
@@ -75,7 +89,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>If this property of a type is its constructor.</td>
+  <td>
+   If this property of a type is its constructor.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>isParsedFunction</ins></td>
@@ -84,7 +100,9 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the property is a function which was parsed.</td>
+  <td>
+   Whether the property is a function which was parsed.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>parsed</ins></td>
@@ -93,16 +111,19 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the property is a function which was parsed.</td>
+  <td>
+   Whether the property is a function which was parsed.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toTypeScriptFunction</ins></td>
   <td colSpan="2"><em>(getLinks: function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string) => string</em></td>
-  
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">If the function was a parsed function, returns <em>TypeScript</em> type.<br/>
-<kbd><strong>getLinks*</strong></kbd> <em><code>function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string</code></em>: Returns the string with links to other types.</td>
+  <td colSpan="2">
+   If the function was a parsed function, returns <em>TypeScript</em> type.<br/>
+   <kbd><strong>getLinks*</strong></kbd> <em><code>function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string</code></em>: Returns the string with links to other types.
+  </td>
  </tr>
 </table>

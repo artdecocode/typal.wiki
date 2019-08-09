@@ -14,7 +14,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The name of the type.</td>
+  <td>
+   The name of the type.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>type</ins></td>
@@ -23,7 +25,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The type of the type.</td>
+  <td>
+   The type of the type.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>closureType</ins></td>
@@ -32,7 +36,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>An overriding type for closure to generate externs, e.g., <code>function(string): boolean</code> instead of <code>(s:string) =&gt; boolean</code>.</td>
+  <td>
+   An overriding type for closure to generate externs, e.g., <code>function(string): boolean</code> instead of <code>(s:string) =&gt; boolean</code>.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>description</ins></td>
@@ -41,7 +47,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The description of the type.</td>
+  <td>
+   The description of the type.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>noToc</ins></td>
@@ -50,7 +58,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the type should not be included in the table of contents (for <em>Documentary</em>).</td>
+  <td>
+   Whether the type should not be included in the table of contents (for <em>Documentary</em>).
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>spread</ins></td>
@@ -59,7 +69,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>When generating JSDoc, print all properties of the type, but loose individual property description.</td>
+  <td>
+   When generating JSDoc, print all properties of the type, but loose individual property description.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>noExpand</ins></td>
@@ -68,7 +80,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Don't print each property description.</td>
+  <td>
+   Don't print each property description.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>import</ins></td>
@@ -77,7 +91,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether the type as an import.</td>
+  <td>
+   Whether the type as an import.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>link</ins></td>
@@ -86,7 +102,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>If the type is an import, the link to the documentation page.</td>
+  <td>
+   If the type is an import, the link to the documentation page.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>properties</ins></td>
@@ -95,7 +113,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The properties of the type.</td>
+  <td>
+   The properties of the type.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>namespace</ins></td>
@@ -104,7 +124,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The type's namespace, e.g., <code>_typal</code>.</td>
+  <td>
+   The type's namespace, e.g., <code>_typal</code>.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>ns</ins></td>
@@ -113,7 +135,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The namespace or an empty string.</td>
+  <td>
+   The namespace or an empty string.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>fullName</ins></td>
@@ -122,7 +146,9 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td>The type name with the namespace is it has with one.</td>
+  <td>
+   The type name with the namespace is it has with one.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
@@ -185,7 +211,9 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr></tr>
  <tr>
-  <td>Types <code>＠constructor</code>, <code>＠interface</code> and <code>＠record</code> can inherit properties from other types using <code>@extends</code>. <a href="https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler#extends-type">Closure Wiki</a>.</td>
+  <td>
+   Types <code>＠constructor</code>, <code>＠interface</code> and <code>＠record</code> can inherit properties from other types using <code>@extends</code>. <a href="https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler#extends-type">Closure Wiki</a>.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>args</ins></td>
@@ -194,18 +222,21 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr></tr>
  <tr>
-  <td>Constructors and interfaces can have arguments defined in <em>types.xml</em>, which will be parsed and stored in this property.</td>
+  <td>
+   Constructors and interfaces can have arguments defined in <em>types.xml</em>, which will be parsed and stored in this property.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
-  <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
-  
+  <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => ?</em></td>
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">Converts a type to a markdown string.<br/>
-<kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.<br/>
-<kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>.</td>
+  <td colSpan="2">
+   Converts a type to a markdown string.<br/>
+   <kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.<br/>
+   <kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>.
+  </td>
  </tr>
 </table>
 
@@ -229,7 +260,9 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td>If specified, this will return an object <code>{ props: ps, anyHaveDefault, constr }</code> for <em>Documentary</em>. Otherwise, returns a string. Semi-private API.</td>
+  <td>
+   If specified, this will return an object <code>{ props: ps, anyHaveDefault, constr }</code> for <em>Documentary</em>. Otherwise, returns a string. Semi-private API.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">flatten</td>
@@ -238,16 +271,19 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td>Whether to follow links of referenced types. This will exclude them from printing in imports when compiling <em>README</em> documentation. If function is passed, it will be called with the name of flattened type.</td>
+  <td>
+   Whether to follow links of referenced types. This will exclude them from printing in imports when compiling <em>README</em> documentation. If function is passed, it will be called with the name of flattened type.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">link</td>
   <td colSpan="2"><em>(arg0: string) => string</em></td>
-  
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
+  <td colSpan="2">
+   The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">details</td>
@@ -256,15 +292,18 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td>The list of types that should be displayed in a <code>&lt;details&gt;</code> element, with the name and description as summary, and the properties table inside.</td>
+  <td>
+   The list of types that should be displayed in a <code>&lt;details&gt;</code> element, with the name and description as summary, and the properties table inside.
+  </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">preprocessDesc</td>
   <td colSpan="2"><em>(arg0: string) => string</em></td>
-  
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
+  <td colSpan="2">
+   How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.
+  </td>
  </tr>
 </table>
