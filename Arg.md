@@ -8,7 +8,7 @@ An argument can be specified in a number of ways:
     
         <arg boolean name="wiki">Whether compiling a Wiki page.</arg>
     
-        <static name="upload">
+        <static async name="upload">
           <arg opt type="string" name="dest">Where to upload.</arg>
           Uploads data to the server.
         </static>
@@ -33,7 +33,7 @@ An argument can be specified in a number of ways:
      </tr>
      <tr>
       <td rowSpan="3" align="center"><kbd>static</kbd> <ins>upload</ins></td>
-      <td><em>(dest?: string) => void</em></td>
+      <td><em>(dest?: string) => Promise</em></td>
      </tr>
      <tr></tr>
      <tr>
@@ -87,16 +87,48 @@ An argument can be specified in a number of ways:
 1. In the body of a method:
     ```xml
     <types namespace="wiki">
-      <method async desc="workHard" desc="Spawns a worker process.">
+    
+      <method async name="workHard" desc="Spawns a worker process.">
         <arg number name="hours">How long to work for.</arg>
         <arg type="wiki.Location" name="location">Where to work.</arg>
       </method>
+    
       <type name="Location">
         <prop number name="lat" />
         <prop number name="long" />
       </type>
     </types>
     ```
+    ## <code>async <ins>workHard</ins>(</code><sub><br/>&nbsp;&nbsp;`hours: number,`<br/>&nbsp;&nbsp;`location: wiki.Location,`<br/></sub><code>): <i>void</i></code>
+    Spawns a worker process.
+    
+     - <kbd><strong>hours*</strong></kbd> <em>`number`</em>: How long to work for.
+     - <kbd><strong>location*</strong></kbd> <em><code>[wiki.Location](#type-wikilocation)</code></em>: Where to work.
+    
+    
+    __<a name="type-wikilocation">`wiki.Location`</a>__
+    <table>
+     <thead><tr>
+      <th>Name</th>
+      <th>Type &amp; Description</th>
+     </tr></thead>
+     <tr>
+      <td rowSpan="3" align="center"><strong>lat*</strong></td>
+      <td><em>number</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td></td>
+     </tr>
+     <tr>
+      <td rowSpan="3" align="center"><strong>long*</strong></td>
+      <td><em>number</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td></td>
+     </tr>
+    </table>
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
