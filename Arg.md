@@ -1,11 +1,18 @@
 An argument can be specified in a number of ways:
 
-1. In the body of the `constructor` or `interface` elements in XML:
+1. In the body of the `constructor` or `interface` elements in XML, and its methods:
     ```xml
     <types>
       <interface name="Example"
         desc="Specifying arguments to a constructor of an interface.">
+    
         <arg boolean name="wiki">Whether compiling a Wiki page.</arg>
+    
+        <static name="upload">
+          <arg opt type="string" name="dest">Where to upload.</arg>
+          Uploads data to the server.
+        </static>
+    
       </interface>
     </types>
     ```
@@ -24,12 +31,20 @@ An argument can be specified in a number of ways:
      <tr>
       <td>Constructor method.</td>
      </tr>
+     <tr>
+      <td rowSpan="3" align="center"><kbd>static</kbd> <ins>upload</ins></td>
+      <td><em>(dest?: string) => void</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Uploads data to the server.</td>
+     </tr>
     </table>
     </details>
 1. In the body of a function of a type:
     ```xml
     <types>
-      <type name="FnExample">
+      <type name="FnExample" desc="A non-instantiable record type.">
         <fn name="getData">
           <arg string name="source">
             The source from which to extract.
@@ -41,29 +56,16 @@ An argument can be specified in a number of ways:
           <arg type="?string" name="input">The input.</arg>
           Transforms given string.
         </function>
-    
-        <static name="upload">
-          <arg opt type="string" name="dest">Where to upload.</arg>
-          Uploads data to the server.
-        </static>
       </type>
     </types>
     ```
     <details>
-     <summary><strong><a name="type-fnexample"><code>FnExample</code></a></strong></summary>
+     <summary><strong><a name="type-fnexample"><code>FnExample</code></a></strong>: A non-instantiable record type.</summary>
     <table>
      <thead><tr>
       <th>Name</th>
       <th>Type &amp; Description</th>
      </tr></thead>
-     <tr>
-      <td rowSpan="3" align="center"><kbd>static</kbd> <strong>upload*</strong></td>
-      <td><em>(dest?: string) => void</em></td>
-     </tr>
-     <tr></tr>
-     <tr>
-      <td>Uploads data to the server.</td>
-     </tr>
      <tr>
       <td rowSpan="3" align="center"><strong>transform*</strong></td>
       <td><em>(input: ?string) => void</em></td>
