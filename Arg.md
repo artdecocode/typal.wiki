@@ -3,12 +3,13 @@ An argument can be specified in a number of ways:
 1. In the body of the `constructor` or `interface` elements in XML:
     ```xml
     <types>
-      <constructor name="Example">
+      <interface name="Example" desc="Specifying arguments to a constructor of an interface.">
         <arg boolean name="wiki">Whether compiling a Wiki page.</arg>
-      </constructor>
+      </interface>
     </types>
     ```
-    __<a name="type-example">`Example`</a>__
+    <details>
+     <summary><strong><a name="type-example"><code>Example</code></a></strong>: Specifying arguments to a constructor of an interface.</summary>
     <table>
      <thead><tr>
       <th>Name</th>
@@ -16,13 +17,14 @@ An argument can be specified in a number of ways:
      </tr></thead>
      <tr>
       <td rowSpan="3" align="center"><ins>constructor</ins></td>
-      <td><em>new (wiki: boolean) => <a href="#type-example">Example</a></em></td>
+      <td><em>new (wiki: boolean) => <a href="#type-example" title="Specifying arguments to a constructor of an interface.">Example</a></em></td>
      </tr>
      <tr></tr>
      <tr>
       <td>Constructor method.</td>
      </tr>
     </table>
+    </details>
 1. In the body of a function of a type:
     ```xml
     <types>
