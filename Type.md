@@ -147,7 +147,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  <tr></tr>
  <tr>
   <td>
-   The type name with the namespace is it has with one.
+   The type name with the namespace if it has with one.
   </td>
  </tr>
  <tr>
@@ -228,14 +228,14 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
-  <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => ?</em></td>
+  <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => { LINE: string, table: (string | { props: !Array&lt;{ prop: <a href="Property#type-property" title="A property of a type.">!Property</a>, typeName: (string | <a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>), name: string, de: string, d: string }&gt;, anyHaveDefault: boolean, constr: boolean }), displayInDetails: string }</em></td>
  </tr>
  <tr></tr>
  <tr>
   <td colSpan="2">
-   Converts a type to a markdown string.<br/>
+   Converts a type to a markdown string. This function is closely integrated with the <em>Documentary</em> package, however can also be used to get a standard markdown string with properties in a table.<br/>
    <kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.<br/>
-   <kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>.
+   <kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>. If <code>narrow</code> is specified, the table returned as an object for manual printing, otherwise a string is returned. WIP.
   </td>
  </tr>
 </table>
