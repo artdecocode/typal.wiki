@@ -198,12 +198,12 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
-  <td><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
-  <td rowSpan="3">-</td>
+  <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => void</em></td>
+  
  </tr>
  <tr></tr>
  <tr>
-  <td>Converts a type to a markdown string.</td>
+  <td colSpan="2">Converts a type to a markdown string.</td>
  </tr>
 </table>
 
@@ -240,12 +240,12 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr>
   <td rowSpan="3" align="center">link</td>
-  <td><em>(arg0: string) => string</em></td>
-  <td rowSpan="3">-</td>
+  <td colSpan="2"><em>(arg0: string) => string</em></td>
+  
  </tr>
  <tr></tr>
  <tr>
-  <td>The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
+  <td colSpan="2">The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">details</td>
@@ -258,11 +258,11 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr>
   <td rowSpan="3" align="center">preprocessDesc</td>
-  <td><em>(arg0: string) => string</em></td>
-  <td rowSpan="3">-</td>
+  <td colSpan="2"><em>(arg0: string) => string</em></td>
+  
  </tr>
  <tr></tr>
  <tr>
-  <td>How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
+  <td colSpan="2">How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
  </tr>
 </table>
