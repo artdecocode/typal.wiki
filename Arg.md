@@ -46,7 +46,7 @@ An argument can be specified in a number of ways. The examples below show the so
     </table>
     </details>
     <hr>
-1. In the body of a function of a type:
+1. In the body of a function of a type, or in its arguments:
     ```xml
     <types>
       <type name="FnExample" desc="A non-instantiable record type.">
@@ -59,9 +59,10 @@ An argument can be specified in a number of ways. The examples below show the so
           </arg>
           Requests the data from the server.
         </fn>
-    
-        <function name="transform" return="string">
-          <arg type="?string" name="input">The input.</arg>
+        <!-- If arguments were simply given as args, their names
+             will be generated, and no description available. -->
+        <function args="Array<string>, number="
+          name="transform" return="string">
           Transforms given string.
         </function>
       </type>
@@ -76,7 +77,7 @@ An argument can be specified in a number of ways. The examples below show the so
      </tr></thead>
      <tr>
       <td rowSpan="3" align="center"><strong>transform*</strong></td>
-      <td><em>(input: ?string) => string</em></td>
+      <td><em>(arg0: Array, arg1: number) => string</em></td>
      </tr>
      <tr></tr>
      <tr>
