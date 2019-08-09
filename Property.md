@@ -59,4 +59,49 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  <tr>
   <td>If the property is optional.</td>
  </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>args</ins></td>
+  <td><em>Array&lt;<a href="Arg#type-arg" title="An argument of a constructor or method.">!Arg</a>&gt;</em></td>
+  <td rowSpan="3"><code>null</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Function properties can have arguments specified inside of their tags.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>If this property of a type is its constructor.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>isParsedFunction</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Whether the property is a function which was parsed.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>parsed</ins></td>
+  <td><em><a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">_typedefsParser.Type</a></em></td>
+  <td rowSpan="3"><code>null</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>Whether the property is a function which was parsed.</td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>toTypeScriptFunction</ins></td>
+  <td><em>(getLinks: function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string) => string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>If the function was a parsed function, returns <em>TypeScript</em> type.</td>
+ </tr>
 </table>

@@ -37,7 +37,7 @@ An argument can be specified in a number of ways. The examples below show the so
      </tr>
      <tr>
       <td rowSpan="3" align="center"><kbd>static</kbd> <ins>upload</ins></td>
-      <td><em>(dest?: string) => !Promise</em></td>
+      <td><em>(dest?: string) => !Promise&lt;void&gt;</em></td>
      </tr>
      <tr></tr>
      <tr>
@@ -76,20 +76,20 @@ An argument can be specified in a number of ways. The examples below show the so
       <th>Type &amp; Description</th>
      </tr></thead>
      <tr>
-      <td rowSpan="3" align="center"><strong>transform*</strong></td>
-      <td><em>(arg0: Array, arg1: number) => string</em></td>
-     </tr>
-     <tr></tr>
-     <tr>
-      <td>Transforms given string.</td>
-     </tr>
-     <tr>
       <td rowSpan="3" align="center"><strong>getData*</strong></td>
       <td><em>(source: string) => !Promise&lt;{ data: string }&gt;</em></td>
      </tr>
      <tr></tr>
      <tr>
       <td>Requests the data from the server.</td>
+     </tr>
+     <tr>
+      <td rowSpan="3" align="center"><strong>transform*</strong></td>
+      <td><em>(arg0: Array&lt;string&gt;, arg1?: number) => string</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Transforms given string.</td>
      </tr>
     </table>
     </details>
@@ -162,7 +162,7 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  </tr>
  <tr></tr>
  <tr>
-  <td>The name of the type.</td>
+  <td>The name of the argument.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>type</ins></td>

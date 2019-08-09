@@ -263,6 +263,6 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td>How to process description. <em>Documentary</em> will strip the tripple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
+  <td>How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
  </tr>
 </table>
