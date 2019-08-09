@@ -3,7 +3,8 @@ An argument can be specified in a number of ways:
 1. In the body of the `constructor` or `interface` elements in XML:
     ```xml
     <types>
-      <interface name="Example" desc="Specifying arguments to a constructor of an interface.">
+      <interface name="Example"
+        desc="Specifying arguments to a constructor of an interface.">
         <arg boolean name="wiki">Whether compiling a Wiki page.</arg>
       </interface>
     </types>
