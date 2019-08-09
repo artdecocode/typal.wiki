@@ -37,7 +37,7 @@ An argument can be specified in a number of ways. The examples below show the so
      </tr>
      <tr>
       <td rowSpan="3" align="center"><kbd>static</kbd> <ins>upload</ins></td>
-      <td><em>(dest?: string) => Promise</em></td>
+      <td><em>(dest?: string) => !Promise</em></td>
      </tr>
      <tr></tr>
      <tr>
@@ -84,7 +84,7 @@ An argument can be specified in a number of ways. The examples below show the so
      </tr>
      <tr>
       <td rowSpan="3" align="center"><strong>getData*</strong></td>
-      <td><em>(source: string) => Promise</em></td>
+      <td><em>(source: string) => !Promise&lt;{ data: string }&gt;</em></td>
      </tr>
      <tr></tr>
      <tr>
