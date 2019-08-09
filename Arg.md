@@ -41,7 +41,7 @@ An argument can be specified in a number of ways:
      </tr>
     </table>
     </details>
-    ---
+    <hr>
 1. In the body of a function of a type:
     ```xml
     <types>
@@ -85,7 +85,7 @@ An argument can be specified in a number of ways:
      </tr>
     </table>
     </details>
-    ---
+    <hr>
 1. In the body of a method:
     ```xml
     <types namespace="wiki">
