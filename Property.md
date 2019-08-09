@@ -102,9 +102,8 @@ __<a name="type-property">`Property`</a>__: A property of a type.
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">If the function was a parsed function, returns _TypeScript_ type.
+  <td colSpan="2">If the function was a parsed function, returns <em>TypeScript</em> type.
 
-&nbsp;<kbd><strong>getLinks*</strong></kbd> <em><code>function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string</code></em>: Returns the string with links to other types.
-  </td>
+<kbd><strong>getLinks*</strong></kbd> <em><code>function(<a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>): string</code></em>: Returns the string with links to other types.</td>
  </tr>
 </table>

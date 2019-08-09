@@ -205,9 +205,8 @@ _ns.Type.prototype.isRecord
  <tr>
   <td colSpan="2">Converts a type to a markdown string.
 
-&nbsp;<kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.
-&nbsp;<kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by _Documentary_.
-  </td>
+<kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.<br/>
+<kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>.</td>
  </tr>
 </table>
 
@@ -249,8 +248,7 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">The function to get a link to the type. By default, appends `#` to the generated link, but in case of Wiki generation, _Documentary_ will make sure that types can be linked across pages.
-  </td>
+  <td colSpan="2">The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.</td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">details</td>
@@ -268,7 +266,6 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a>__: These options are 
  </tr>
  <tr></tr>
  <tr>
-  <td colSpan="2">How to process description. _Documentary_ will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.
-  </td>
+  <td colSpan="2">How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.</td>
  </tr>
 </table>
