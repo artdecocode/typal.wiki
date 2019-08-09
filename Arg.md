@@ -99,14 +99,15 @@ An argument can be specified in a number of ways:
       </type>
     </types>
     ```
-    ## <code>async <ins>workHard</ins>(</code><sub><br/>&nbsp;&nbsp;`hours: number,`<br/>&nbsp;&nbsp;`location: wiki.Location,`<br/></sub><code>): <i>void</i></code>
+    #### <code>async <ins>workHard</ins>(</code><sub><br/>&nbsp;&nbsp;`hours: number,`<br/>&nbsp;&nbsp;`location: wiki.Location,`<br/></sub><code>): <i>void</i></code>
     Spawns a worker process.
     
      - <kbd><strong>hours*</strong></kbd> <em>`number`</em>: How long to work for.
      - <kbd><strong>location*</strong></kbd> <em><code>[wiki.Location](#type-wikilocation)</code></em>: Where to work.
     
     
-    __<a name="type-wikilocation">`wiki.Location`</a>__
+    <details>
+     <summary><strong><a name="type-wikilocation"><code>wiki.Location</code></a></strong></summary>
     <table>
      <thead><tr>
       <th>Name</th>
@@ -129,6 +130,7 @@ An argument can be specified in a number of ways:
       <td></td>
      </tr>
     </table>
+    </details>
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
