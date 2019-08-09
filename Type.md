@@ -204,7 +204,6 @@ _ns.Type.prototype.isRecord
  <tr></tr>
  <tr>
   <td colSpan="2">Converts a type to a markdown string.<br/>
-<br/>
 <kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;</code></em>: The array with all types for linking.<br/>
 <kbd><strong>opts*</strong></kbd> <em><code><a href="#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a></code></em>: Options passed by <em>Documentary</em>.</td>
  </tr>
