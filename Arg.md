@@ -1,4 +1,4 @@
-An argument can be specified in a number of ways:
+An argument can be specified in a number of ways. The examples below show the source code and how it is rendered by _Documentary_:
 
 1. In the body of the `constructor` or `interface` elements in XML, and its methods:
     ```xml
@@ -6,8 +6,12 @@ An argument can be specified in a number of ways:
       <interface name="Example"
         desc="Specifying arguments to a constructor of an interface.">
     
+        <!-- arguments to constructors/interfaces will be
+             converted into the `constructor` property. -->
         <arg boolean name="wiki">Whether compiling a Wiki page.</arg>
     
+        <!-- Functions that the type has can be written as
+             fn/function/static -->
         <static async name="upload">
           <arg opt type="string" name="dest">Where to upload.</arg>
           Uploads data to the server.
@@ -46,14 +50,17 @@ An argument can be specified in a number of ways:
     ```xml
     <types>
       <type name="FnExample" desc="A non-instantiable record type.">
-        <fn name="getData">
+    
+        <!-- The arguments must come before the description of
+             the function. -->
+        <fn async name="getData" return="{ data: string }">
           <arg string name="source">
             The source from which to extract.
           </arg>
           Requests the data from the server.
         </fn>
     
-        <function name="transform">
+        <function name="transform" return="string">
           <arg type="?string" name="input">The input.</arg>
           Transforms given string.
         </function>
@@ -69,7 +76,7 @@ An argument can be specified in a number of ways:
      </tr></thead>
      <tr>
       <td rowSpan="3" align="center"><strong>transform*</strong></td>
-      <td><em>(input: ?string) => void</em></td>
+      <td><em>(input: ?string) => string</em></td>
      </tr>
      <tr></tr>
      <tr>
@@ -77,7 +84,7 @@ An argument can be specified in a number of ways:
      </tr>
      <tr>
       <td rowSpan="3" align="center"><strong>getData*</strong></td>
-      <td><em>(source: string) => void</em></td>
+      <td><em>(source: string) => Promise</em></td>
      </tr>
      <tr></tr>
      <tr>
