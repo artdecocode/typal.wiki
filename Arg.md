@@ -29,10 +29,15 @@ An argument can be specified in a number of ways:
     ```
 1. In the body of a method:
     ```xml
-    <types>
+    <types namespace="wiki">
       <method async desc="workHard" desc="Spawns a worker process.">
         <arg number name="hours">How long to work for.</arg>
+        <arg type="wiki.Location" name="location">Where to work.</arg>
       </method>
+      <type name="Location">
+        <prop number name="lat" />
+        <prop number name="long" />
+      </type>
     </types>
     ```
 
@@ -80,3 +85,8 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
   <td>Description of the argument.</td>
  </tr>
 </table>
+
+
+
+
+
