@@ -35,7 +35,7 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td>Constructor method.
     
-     - <kbd><strong>wiki*</strong></kbd> <em>`boolean`</em>: Whether compiling a Wiki page.
+    &nbsp;<kbd><strong>wiki*</strong></kbd> <em>`boolean`</em>: Whether compiling a Wiki page.
       </td>
      </tr>
      <tr>
@@ -46,7 +46,7 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td>Uploads data to the server.
     
-     - <kbd>dest</kbd> <em>`string`</em> (optional): Where to upload.
+    &nbsp;<kbd>dest</kbd> <em>`string`</em> (optional): Where to upload.
       </td>
      </tr>
     </table>
@@ -89,7 +89,7 @@ An argument can be specified in a number of ways. The examples below show the so
      <tr>
       <td>Requests the data from the server.
     
-     - <kbd><strong>source*</strong></kbd> <em>`string`</em>: The source from which to extract.
+    &nbsp;<kbd><strong>source*</strong></kbd> <em>`string`</em>: The source from which to extract.
       </td>
      </tr>
      <tr>
