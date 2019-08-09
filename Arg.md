@@ -29,15 +29,19 @@ An argument can be specified in a number of ways:
 1. In the body of a function of a type:
     ```xml
     <types>
-      <type name="Example">
+      <type name="FnExample">
         <fn name="getData">
-          <arg string name="source">The source from which to extract.</arg>
+          <arg string name="source">
+            The source from which to extract.
+          </arg>
           Requests the data from the server.
         </fn>
+    
         <function name="transform">
-          <arg type="?string" name="">The input.</arg>
+          <arg type="?string" name="input">The input.</arg>
           Transforms given string.
         </function>
+    
         <static name="upload">
           <arg opt type="string" name="dest">Where to upload.</arg>
           Uploads data to the server.
@@ -45,6 +49,39 @@ An argument can be specified in a number of ways:
       </type>
     </types>
     ```
+    <details>
+     <summary><strong><a name="type-fnexample"><code>FnExample</code></a></strong></summary>
+    <table>
+     <thead><tr>
+      <th>Name</th>
+      <th>Type &amp; Description</th>
+     </tr></thead>
+     <tr>
+      <td rowSpan="3" align="center"><kbd>static</kbd> <strong>upload*</strong></td>
+      <td><em>(dest?: string) => void</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Uploads data to the server.</td>
+     </tr>
+     <tr>
+      <td rowSpan="3" align="center"><strong>transform*</strong></td>
+      <td><em>(input: ?string) => void</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Transforms given string.</td>
+     </tr>
+     <tr>
+      <td rowSpan="3" align="center"><strong>getData*</strong></td>
+      <td><em>(source: string) => void</em></td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>Requests the data from the server.</td>
+     </tr>
+    </table>
+    </details>
 1. In the body of a method:
     ```xml
     <types namespace="wiki">
@@ -58,6 +95,12 @@ An argument can be specified in a number of ways:
       </type>
     </types>
     ```
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/0.svg]]
+</a></p>
+
+The actual _Arg_ interface is the following:
 
 __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
 <table>
@@ -78,7 +121,7 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  <tr>
   <td rowSpan="3" align="center"><ins>type</ins></td>
   <td><em>string</em></td>
-  <td rowSpan="3">``</td>
+  <td rowSpan="3"><code></code></td>
  </tr>
  <tr></tr>
  <tr>
@@ -96,7 +139,7 @@ __<a name="type-arg">`Arg`</a>__: An argument of a constructor or method.
  <tr>
   <td rowSpan="3" align="center"><ins>description</ins></td>
   <td><em>string</em></td>
-  <td rowSpan="3">``</td>
+  <td rowSpan="3"><code></code></td>
  </tr>
  <tr></tr>
  <tr>
