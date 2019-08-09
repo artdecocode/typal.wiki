@@ -7,8 +7,8 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
  </tr></thead>
  <tr>
   <td rowSpan="3" align="center"><ins>return</ins></td>
-  <td><em>?string</em></td>
-  <td rowSpan="3"><code>null</code></td>
+  <td><em>string</em></td>
+  <td rowSpan="3"><code>void</code></td>
  </tr>
  <tr></tr>
  <tr>

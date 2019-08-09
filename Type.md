@@ -189,7 +189,7 @@ _ns.Type.prototype.isRecord
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>args</ins></td>
-  <td><em>Array&lt;!Arg&gt;</em></td>
+  <td><em>Array&lt;<a href="Arg#type-arg" title="An argument of a constructor or method.">!Arg</a>&gt;</em></td>
   <td rowSpan="3"><code>null</code></td>
  </tr>
  <tr></tr>
