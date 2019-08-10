@@ -11,7 +11,7 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
 <a name="table-of-contents"></a>
 
 - [On This Page](#on-this-page)
-- [`getNameWithDefault(name: string, defaultValue: ?(string|boolean|number), type: string=, parentParam: string=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
+- [`getNameWithDefault(name, defaultValue, type=, parentParam=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
 - [`parseFile(xml: string, rootNamespace: string=): { types, imports, namespace }`](#parsefilexml-stringrootnamespace-string--types-imports-namespace-)
   * [Root Namespace](#root-namespace)
 
@@ -19,9 +19,19 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
   [[/.documentary/section-breaks/0.svg]]
 </a></p>
 
-## <code><ins>getNameWithDefault</ins>(</code><sub><br/>&nbsp;&nbsp;`name: string,`<br/>&nbsp;&nbsp;`defaultValue: ?(string|boolean|number),`<br/>&nbsp;&nbsp;`type: string=,`<br/>&nbsp;&nbsp;`parentParam: string=,`<br/></sub><code>): <i>string</i></code>
+## <code><ins>getNameWithDefault</ins>(</code><sub><br/>&nbsp;&nbsp;`name: string,`<br/>&nbsp;&nbsp;`defaultValue: ?(string|boolean|number),`<br/>&nbsp;&nbsp;`type=: string,`<br/>&nbsp;&nbsp;`parentParam=: string,`<br/></sub><code>): <i>string</i></code>
+Return a name of a property with its default value, and surrounded by square brackets if default is given. If type is boolean or number, the default value is not surrounded by "".
 
-Returns the name of a property with its default value, and surrounded by square brackets if default is given. If type is boolean or number, the default value is not surrounded by "". The default values are only used for _VSCode_ because _GCC_ does not use this information.
+ - <kbd><strong>name*</strong></kbd> <em>`string`</em>: The name of the param.
+ - <kbd><strong>defaultValue*</strong></kbd> <em><code>?(string \| boolean \| number)</code></em>: The default value, if exists. `null` does not mean the `null` default value, it means that there isn't one.
+ - <kbd>type</kbd> <em>`string`</em> (optional): The type of the param.
+ - <kbd>parentParam</kbd> <em>`string`</em> (optional): Name of the parent parameter.
+
+The default values are only used for visual feedback as _VSCode_ does not show that information anywhere, and _GCC_ does not use it in compilation.
+
+Constructors and interfaces don't have optional properties since _Closure Compiler_ expects all declared options to be initialised in the constructor method, or specified with getters.
+
+_E.g., the following JSDoc includes the params generated with this method (with the addition of `[]` and annotations' tags):_
 
 ```js
 /**
