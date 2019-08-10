@@ -1,7 +1,7 @@
 The package is available by importing its named functions and classes:
 
 ```js
-import { Type, Property, getNameWithDefault, parseFile } from 'typal'
+import { getLinks, getNameWithDefault, parseFile } from 'typal'
 ```
 
 Its primary use is in _Documentary_, and the API is therefore semi-private.
@@ -14,6 +14,7 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
 - [`getNameWithDefault(name, defaultValue, type=, parentParam=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
 - [`parseFile(xml, namespace=): { namespace: string, types: !Array<!Type>, imports: !Array<!Import> }`](#parsefilexml-stringnamespace-string--namespace-string-types-arraytype-imports-arrayimport-)
   * [Root Namespace](#root-namespace)
+- [`getLinks(allTypes, type, opts=): string`](#getlinksalltypes-arraytypetype-string_typedefsparsertypeopts-linkingoptions-string)
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
@@ -310,3 +311,13 @@ const getFile = async () => {
   imports: [] }
 ```
 
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/3.svg]]
+</a></p>
+
+## <code><ins>getLinks</ins>(</code><sub><br/>&nbsp;&nbsp;`allTypes: !Array<Type>,`<br/>&nbsp;&nbsp;`type: string|!_typedefsParser.Type,`<br/>&nbsp;&nbsp;`opts=: !LinkingOptions,`<br/></sub><code>): <i>string</i></code>
+Gets links for markdown. Iterates through the types to find referenced ones, and returns a string which contains a link to it.
+
+ - <kbd><strong>allTypes*</strong></kbd> <em><code>!Array&lt;<a href="Type#type-type" title="A representation of a type.">Type</a>&gt;</code></em>: All types that can be linked.
+ - <kbd><strong>type*</strong></kbd> <em><code>(string \| <a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>)</code></em>: The type or parsed type that should be serialised.
+ - <kbd>opts</kbd> <em><code><a href="To-Markdown#type-linkingoptions" title="Options for linking.">!LinkingOptions</a></code></em> (optional): Options for linking.
