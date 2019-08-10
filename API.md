@@ -12,7 +12,11 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
 
 - [On This Page](#on-this-page)
 - [`getNameWithDefault(name, defaultValue, type=, parentParam=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
-- [`parseFile(xml: string, rootNamespace: string=): { types, imports, namespace }`](#parsefilexml-stringrootnamespace-string--types-imports-namespace-)
+- [`parseFile(xml, namespace=): {
+    namespace: string,
+    types: !Array<!Type>,
+    imports: !Array<!Import>
+  }`](#parsefilexml-stringnamespace-string-----namespace-string----types-arraytype----imports-arrayimport--)
   * [Root Namespace](#root-namespace)
 
 <p align="center"><a href="#table-of-contents">
@@ -64,9 +68,15 @@ arg.world=27
   [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
-## <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`rootNamespace: string=,`<br/></sub><code>): <i>{ types, imports, namespace }</i></code>
+## <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`namespace=: string,`<br/></sub><code>): <i>{
+    namespace: string,
+    types: !Array<!Type>,
+    imports: !Array<!Import>
+  }</i></code>
+Parses the types.xml file. Looks for `<type>`, `<constructor>`, `<interface>` and `<method>` elements and extracts their properties, functions and arguments.
 
-Returns the string parsed into _Types_ and _Properties_.
+ - <kbd><strong>xml*</strong></kbd> <em>`string`</em>: The content of the `xml` file.
+ - <kbd>namespace</kbd> <em>`string`</em> (optional): Namespace to ignore in types and properties.
 
 _Given the following types file:_
 
