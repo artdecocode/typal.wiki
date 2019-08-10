@@ -107,7 +107,6 @@ _The result will contain Types and Imports:_
        noToc: false,
        spread: false,
        noExpand: false,
-       import: false,
        link: null,
        properties: [],
        namespace: null,
@@ -124,7 +123,6 @@ _The result will contain Types and Imports:_
        noToc: false,
        spread: false,
        noExpand: false,
-       import: false,
        link: null,
        properties: 
         [ Property {
@@ -177,21 +175,13 @@ _The result will contain Types and Imports:_
        args: null } ],
   imports: 
    [ Import {
-       ns: 'http',
-       name: 'ServerResponse',
-       from: 'http',
-       desc: undefined,
-       link: undefined } ],
-  Imports: 
-   [ Type {
        name: 'ServerResponse',
        type: 'import(\'http\').ServerResponse',
        closureType: 'import(\'http\').ServerResponse',
-       description: null,
+       description: '',
        noToc: true,
        spread: false,
        noExpand: false,
-       import: true,
        link: null,
        properties: [],
        namespace: 'http',
@@ -199,7 +189,8 @@ _The result will contain Types and Imports:_
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null } ] }
+       args: null,
+       from: 'http' } ] }
 ```
 
 <p align="center"><a href="#table-of-contents">
@@ -250,7 +241,6 @@ const getFile = async () => {
        noToc: false,
        spread: false,
        noExpand: false,
-       import: false,
        link: null,
        properties: [],
        namespace: null,
@@ -267,7 +257,6 @@ const getFile = async () => {
        noToc: false,
        spread: false,
        noExpand: false,
-       import: false,
        link: null,
        properties: [],
        namespace: null,
@@ -284,7 +273,6 @@ const getFile = async () => {
        noToc: false,
        spread: false,
        noExpand: false,
-       import: false,
        link: null,
        properties: 
         [ Property {
@@ -307,7 +295,6 @@ const getFile = async () => {
        isRecord: false,
        extends: null,
        args: null } ],
-  imports: [],
-  Imports: [] }
+  imports: [] }
 ```
 

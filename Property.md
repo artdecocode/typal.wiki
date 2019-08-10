@@ -105,6 +105,28 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   </td>
  </tr>
  <tr>
+  <td rowSpan="3" align="center"><ins>aliases</ins></td>
+  <td><em>!Array&lt;string&gt;</em></td>
+  <td rowSpan="3"><code>[]</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   What aliases the property has.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>static</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   When writing externs, this will prevent adding <code>.prototype</code>, e.g., <code>Type.static</code> instead of <code>Type.prototype.static</code>.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>parsed</ins></td>
   <td><em><a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">_typedefsParser.Type</a></em></td>
   <td rowSpan="3"><code>null</code></td>
