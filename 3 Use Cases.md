@@ -505,20 +505,19 @@ e.end("__hello world__");
 <tr><td><em>stdout</em></td></tr>
 <tr><td>
 
-```js
-java -jar /Users/zavr/node_modules/google-closure-compiler-java/compiler.jar \
---compilation_level ADVANCED --language_out ECMASCRIPT_2017 --formatting \
+<pre>java -jar /Users/zavr/node_modules/google-closure-compiler-java/compiler.jar \
+--compilation_level ADVANCED --language_out ECMASCRIPT_2018 --formatting \
 PRETTY_PRINT --externs example/restream/externs.js --package_json_entry_names \
 module,main --entry_point example/restream/program.js --externs \
-../../depack/src/node_modules/@depack/externs/v8/stream.js --externs \
-../../depack/src/node_modules/@depack/externs/v8/events.js --externs \
-../../depack/src/node_modules/@depack/externs/v8/global.js --externs \
-../../depack/src/node_modules/@depack/externs/v8/global/buffer.js --externs \
-../../depack/src/node_modules/@depack/externs/v8/nodejs.js
+node_modules/@externs/nodejs/v8/stream.js --externs \
+node_modules/@externs/nodejs/v8/events.js --externs \
+node_modules/@externs/nodejs/v8/global.js --externs \
+node_modules/@externs/nodejs/v8/global/buffer.js --externs \
+node_modules/@externs/nodejs/v8/nodejs.js
 Modules: example/restream/compat.js
 Built-ins: stream
-Running Google Closure Compiler 20190709            
-```
+Running Google Closure Compiler 20190929<a id="_ind0" href="#_ind0"><img src="wiki/.documentary/indicatrix.gif"></a>
+</pre>
 </td></tr>
 <tr><td><em>stderr</em></td></tr>
 </table>
