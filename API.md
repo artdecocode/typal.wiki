@@ -127,7 +127,8 @@ _The result will contain Types and Imports:_
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null },
+       args: null,
+       examples: [] },
      Type {
        name: 'StaticConfig',
        type: null,
@@ -151,7 +152,8 @@ _The result will contain Types and Imports:_
             parsed: { name: 'string' },
             args: null,
             _static: false,
-            isConstructor: false },
+            isConstructor: false,
+            examples: [] },
           Property {
             name: 'maxage',
             description: 'Browser cache max-age in milliseconds.',
@@ -165,7 +167,8 @@ _The result will contain Types and Imports:_
             parsed: { name: 'number' },
             args: null,
             _static: false,
-            isConstructor: false },
+            isConstructor: false,
+            examples: [] },
           Property {
             name: 'hidden',
             description: 'Allow transfer of hidden files.',
@@ -179,13 +182,15 @@ _The result will contain Types and Imports:_
             parsed: { name: 'boolean' },
             args: null,
             _static: false,
-            isConstructor: false } ],
+            isConstructor: false,
+            examples: [] } ],
        namespace: null,
        isConstructor: false,
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null } ],
+       args: null,
+       examples: [] } ],
   imports: 
    [ Import {
        name: 'ServerResponse',
@@ -203,6 +208,7 @@ _The result will contain Types and Imports:_
        isRecord: false,
        extends: null,
        args: null,
+       examples: [],
        from: 'http' } ] }
 ```
 
@@ -261,7 +267,8 @@ const getFile = async () => {
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null },
+       args: null,
+       examples: [] },
      Type {
        name: 'GoodMorning',
        type: 'HelloWorld',
@@ -277,7 +284,8 @@ const getFile = async () => {
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null },
+       args: null,
+       examples: [] },
      Type {
        name: 'Conf',
        type: null,
@@ -301,13 +309,15 @@ const getFile = async () => {
             parsed: { name: 'HelloWorld' },
             args: null,
             _static: false,
-            isConstructor: false } ],
+            isConstructor: false,
+            examples: [] } ],
        namespace: null,
        isConstructor: false,
        isInterface: false,
        isRecord: false,
        extends: null,
-       args: null } ],
+       args: null,
+       examples: [] } ],
   imports: [] }
 ```
 

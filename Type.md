@@ -227,6 +227,17 @@ _ns.Type.prototype.isRecord
   </td>
  </tr>
  <tr>
+  <td rowSpan="3" align="center"><ins>examples</ins></td>
+  <td><em>!Array&lt;string&gt;</em></td>
+  <td rowSpan="3"><code>[]</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Examples that have been read.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>toMarkdown</ins></td>
   <td colSpan="2"><em>(allTypes: !Array&lt;<a href="#type-type" title="A representation of a type.">!Type</a>&gt;, opts: <a href="To-Markdown#type-tomarkdownoptions" title="These options are there for _Documentary_ integration as these 2 packages work together.">!ToMarkdownOptions</a>) => { LINE: string, table: (string | { props: !Array&lt;{ prop: <a href="Property#type-property" title="A property of a type.">!Property</a>, typeName: (string | <a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">!_typedefsParser.Type</a>), name: string, de: string, d: string }&gt;, anyHaveDefault: boolean, constr: boolean }), displayInDetails: boolean }</em></td>
  </tr>

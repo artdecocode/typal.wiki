@@ -127,6 +127,17 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   </td>
  </tr>
  <tr>
+  <td rowSpan="3" align="center"><ins>examples</ins></td>
+  <td><em>!Array&lt;string&gt;</em></td>
+  <td rowSpan="3"><code>[]</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Examples that have been read.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>parsed</ins></td>
   <td><em><a href="https://github.com/artdecocode/parser#type-type" title="A parsed Closure Compiler type.">_typedefsParser.Type</a></em></td>
   <td rowSpan="3"><code>null</code></td>
