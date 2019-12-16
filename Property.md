@@ -149,3 +149,36 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   </td>
  </tr>
 </table>
+
+There's a special type of property called an _Fn_. This one is created when properties are expressed with `<fn>` or `<function>` tags. However, when a property is declared using `<prop>` but with a function as its type, like `<prop type="function()">`, it's not an _Fn_. This will probably change in the future.
+
+__<a name="type-fn">`Fn`</a> extends <a href="#type-property" title="A property of a type.">`Property`</a>__: This is a property of a constructor/interface which is a function.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+  <th>Initial</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   If this property of a type is its constructor.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>async</ins></td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Whether this is an async function.
+  </td>
+ </tr>
+</table>

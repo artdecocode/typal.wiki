@@ -108,7 +108,7 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
  </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>properties</ins></td>
-  <td><em>!Array&lt;!(<a href="Property#type-property" title="A property of a type.">Property</a> | Fn)&gt;</em></td>
+  <td><em>!Array&lt;!(<a href="Property#type-property" title="A property of a type.">Property</a> | <a href="Property#type-fn" title="This is a property of a constructor/interface which is a function.">Fn</a>)&gt;</em></td>
   <td rowSpan="3"><code>[]</code></td>
  </tr>
  <tr></tr>
