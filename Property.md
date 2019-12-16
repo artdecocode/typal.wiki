@@ -83,17 +83,6 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   </td>
  </tr>
  <tr>
-  <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
-  <td><em>boolean</em></td>
-  <td rowSpan="3"><code>false</code></td>
- </tr>
- <tr></tr>
- <tr>
-  <td>
-   If this property of a type is its constructor.
-  </td>
- </tr>
- <tr>
   <td rowSpan="3" align="center"><ins>isParsedFunction</ins></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>false</code></td>

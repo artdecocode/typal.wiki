@@ -152,7 +152,6 @@ _The result will contain Types and Imports:_
             parsed: { name: 'string' },
             args: null,
             _static: false,
-            isConstructor: false,
             examples: [] },
           Property {
             name: 'maxage',
@@ -167,7 +166,6 @@ _The result will contain Types and Imports:_
             parsed: { name: 'number' },
             args: null,
             _static: false,
-            isConstructor: false,
             examples: [] },
           Property {
             name: 'hidden',
@@ -182,7 +180,6 @@ _The result will contain Types and Imports:_
             parsed: { name: 'boolean' },
             args: null,
             _static: false,
-            isConstructor: false,
             examples: [] } ],
        namespace: null,
        isConstructor: false,
@@ -309,7 +306,6 @@ const getFile = async () => {
             parsed: { name: 'HelloWorld' },
             args: null,
             _static: false,
-            isConstructor: false,
             examples: [] } ],
        namespace: null,
        isConstructor: false,

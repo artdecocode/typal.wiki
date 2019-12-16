@@ -22,7 +22,7 @@ _For example, given the following types_:
 _The next externs will be generated:_
 
 ```js
-/* typal doc-wiki/Default-And-Initial/types.xml externs */
+/* typal wiki/Default-And-Initial/types.xml externs */
 /**
  * @record
  */
