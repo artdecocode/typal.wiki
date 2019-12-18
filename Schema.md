@@ -9,6 +9,8 @@ The types can be defined according to the following schema. It consists of the `
 - [Property](#property)
 - [Import](#import)
 
+
+
 # Types
 
 ```xml
@@ -50,6 +52,7 @@ The single root element for the XML file.
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg|width=25]]
 </a></p>
+
 
 ## Type
 
@@ -178,6 +181,7 @@ The type represents a _JSDoc_ type.
   [[/.documentary/section-breaks/1.svg|width=25]]
 </a></p>
 
+
 ## Property
 
 The properties are found inside of the `Type` elements. At the moment, the *must* have a description, otherwise the parsing won't work.
@@ -200,6 +204,20 @@ Property Description.
 - `opt` [_optional_]: whether the property is optional. In externs this will result in `{ prop: (string|undefined) }`.
 - `default` [_optional_]: the default value of the property. Used to add the `Default: value.` to the property description, and `@param {type} [prop=default]` when annotating JS functions.
 - `closure` [_optional_]: an override of the type when generating doc in closure mode.
+- `example` [_optional_]: the comma-separated paths to examples (e.g., `example/jsdoc/hello.js,example/jsdoc/world.js`). When starts with `.`, the paths are resolved relative to the type file. The content of examples can be wrapped like so:
+    ```js
+    import test from 'test'
+    function run() {
+      /* start example */
+      test('hello')
+      /// A triple slash lines will break the example code block
+      /// and appear as normal text.
+      test('world')
+      /* end example */
+    }
+    ```
+- `example-override` [_optional_]: the comma-separated overrides for imports in examples, e.g., `../../src => @scope/package`. This allows to print user-friendly examples to documentation, and execute examples as the same time.
+- `template-no-return` [_optional_]: when generating templates for constructors, this will prevent their return type (_deprecated_).
 
 <table>
 <tr><th>

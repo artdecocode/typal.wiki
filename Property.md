@@ -181,4 +181,15 @@ __<a name="type-fn">`Fn`</a> extends <a href="#type-property" title="A property 
    Whether this is an async function.
   </td>
  </tr>
+ <tr>
+  <td rowSpan="3" align="center"><ins>return</ins></td>
+  <td><em>string</em></td>
+  <td rowSpan="3"><code>''</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   The return of the function.
+  </td>
+ </tr>
 </table>
