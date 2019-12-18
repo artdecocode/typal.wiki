@@ -9,8 +9,6 @@ The types can be defined according to the following schema. It consists of the `
 - [Property](#property)
 - [Import](#import)
 
-
-
 # Types
 
 ```xml
@@ -221,7 +219,7 @@ Property Description.
 
 <table>
 <tr><th>
-  Properties (<a href="example/schema/import.xml">view property.xml</a>)
+  Properties (<a href="example/schema/property.xml">view property.xml</a>)
 </th></tr>
 <tr><td>
 
@@ -233,11 +231,16 @@ Property Description.
     <prop string name="string">The string property.</prop>
     <prop type="Example" name="example">The custom type property.</prop>
     <prop opt type="Example" name="optional">The optional property.</prop>
-    <prop string name="default" default="hello-world">
+    <prop string name="default" default="hello">
       The default property.
     </prop>
     <prop type="Example" closure="_ns.Example" name="closure">
       The Closure override property.
+    </prop>
+    <prop string name="example"
+      example="example/schema/jsdoc.js"
+      example-override="../src => typal">
+      A property with an example.
     </prop>
   </type>
 </types>
@@ -246,22 +249,48 @@ Property Description.
 <tr><td>The properties are listed inside of types and must have descriptions which are trimmed.</tr></td>
 <tr><td>
 
-```js
+````js
 /* typal example/schema/property.xml */
 /**
- * @suppress {nonStandardJsDocs}
  * @typedef {Object} Example
  * @prop {boolean} boolean The boolean property.
  * @prop {number} number The number property.
  * @prop {string} string The string property.
  * @prop {Example} example The custom type property.
  * @prop {Example} [optional] The optional property.
- * @prop {string} [default="hello-world"] The default property. Default `hello-world`.
- * @prop {_ns.Example} closure The Closure override property.
+ * @prop {string} [default="hello"] The default property. Default `hello`.
+ * @prop {Example} closure The Closure override property.
+ * @prop {string} example A property with an example.
+ * ```js
+ * import typal from 'typal'
+ *
+ * ```
+ * standard logging
+ * ```js
+ * typal('hello world')
+ *
+ * ```
+ * verbose logging
+ * ```js
+ * typal('', { verbose: true })
+ * ```
  */
-```
+````
 </td></tr>
 <tr><td><em>Typal</em> will extract properties from xml file and insert them into <em>JSDoc</em>.</tr></td>
+<tr><td>
+
+```js
+import typal from '../src'
+
+/// standard logging
+typal('hello world')
+
+/// verbose logging
+typal('', { verbose: true })
+```
+</td></tr>
+<tr><td>The examples can take advantage of <code>/* start/end example */</code> markers and imports renaming.</tr></td>
 </table>
 
 
