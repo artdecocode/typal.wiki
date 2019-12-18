@@ -281,6 +281,10 @@ Property Description.
 <tr><td>
 
 ```js
+import outsideExample from 'rqt'
+/* start example */
+```
+```js
 import typal from '../src'
 
 /// standard logging
@@ -288,6 +292,9 @@ typal('hello world')
 
 /// verbose logging
 typal('', { verbose: true })
+```
+```js
+/* end example */
 ```
 </td></tr>
 <tr><td>The examples can take advantage of <code>/* start/end example */</code> markers and imports renaming.</tr></td>
