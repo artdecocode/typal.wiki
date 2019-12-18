@@ -12,7 +12,7 @@ Its primary use is in _Documentary_, and the API is therefore semi-private.
 
 - [On This Page](#on-this-page)
 - [`getNameWithDefault(name, defaultValue, type=, parentParam=): string`](#getnamewithdefaultname-stringdefaultvalue-stringbooleannumbertype-stringparentparam-string-string)
-- [`parseFile(xml, namespace=): { namespace: string, types: !Array<!Type>, imports: !Array<!Import> }`](#parsefilexml-stringnamespace-string--namespace-string-types-arraytype-imports-arrayimport-)
+- [`parseFile(xml, namespace=, location=): { namespace: string, types: !Array<!Type>, imports: !Array<!Import> }`](#parsefilexml-stringnamespace-stringlocation-string--namespace-string-types-arraytype-imports-arrayimport-)
   * [Root Namespace](#root-namespace)
 - [`getLinks(allTypes, type, opts=): string`](#getlinksalltypes-arraytypetype-string_typedefsparsertypeopts-linkingoptions-string)
 
@@ -65,11 +65,12 @@ arg.world=27
   [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
-## <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`namespace=: string,`<br/></sub><code>): <i>{ namespace: string, types: !Array<!Type>, imports: !Array<!Import> }</i></code>
+## <code><ins>parseFile</ins>(</code><sub><br/>&nbsp;&nbsp;`xml: string,`<br/>&nbsp;&nbsp;`namespace=: string,`<br/>&nbsp;&nbsp;`location=: string,`<br/></sub><code>): <i>{ namespace: string, types: !Array<!Type>, imports: !Array<!Import> }</i></code>
 Parses the types.xml file. Looks for `<type>`, `<constructor>`, `<interface>` and `<method>` elements and extracts their properties, functions and arguments.
 
  - <kbd><strong>xml*</strong></kbd> <em>`string`</em>: The content of the `xml` file.
  - <kbd>namespace</kbd> <em>`string`</em> (optional): Namespace to ignore in types and properties.
+ - <kbd>location</kbd> <em>`string`</em> (optional): The path to the file. Used to resolve relative paths for examples.
 
 _Given the following types file:_
 
@@ -128,7 +129,8 @@ _The result will contain Types and Imports:_
        isRecord: false,
        extends: null,
        args: null,
-       examples: [] },
+       examples: [],
+       file: null },
      Type {
        name: 'StaticConfig',
        type: null,
@@ -187,7 +189,8 @@ _The result will contain Types and Imports:_
        isRecord: false,
        extends: null,
        args: null,
-       examples: [] } ],
+       examples: [],
+       file: null } ],
   imports: 
    [ Import {
        name: 'ServerResponse',
@@ -206,6 +209,7 @@ _The result will contain Types and Imports:_
        extends: null,
        args: null,
        examples: [],
+       file: null,
        from: 'http' } ] }
 ```
 
@@ -265,7 +269,8 @@ const getFile = async () => {
        isRecord: false,
        extends: null,
        args: null,
-       examples: [] },
+       examples: [],
+       file: null },
      Type {
        name: 'GoodMorning',
        type: 'HelloWorld',
@@ -282,7 +287,8 @@ const getFile = async () => {
        isRecord: false,
        extends: null,
        args: null,
-       examples: [] },
+       examples: [],
+       file: null },
      Type {
        name: 'Conf',
        type: null,
@@ -313,7 +319,8 @@ const getFile = async () => {
        isRecord: false,
        extends: null,
        args: null,
-       examples: [] } ],
+       examples: [],
+       file: null } ],
   imports: [] }
 ```
 

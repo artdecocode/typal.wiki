@@ -516,7 +516,7 @@ node_modules/@externs/nodejs/v8/global/buffer.js --externs \
 node_modules/@externs/nodejs/v8/nodejs.js
 Modules: example/restream/compat.js
 Built-ins: stream
-Running Google Closure Compiler 20190929<a id="_ind0" href="#_ind0"><img src=".documentary/indicatrix.gif"></a>
+Running Google Closure Compiler 20190929<a id="_ind0" href="#_ind0"><img src="wiki.git/.documentary/indicatrix.gif"></a>
 </pre>
 </td></tr>
 <tr><td><em>stderr</em></td></tr>
