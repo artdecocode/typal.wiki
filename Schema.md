@@ -109,7 +109,7 @@ The type represents a _JSDoc_ type.
      */
     /**
      * @suppress {nonStandardJsDocs}
-     * @typedef {_ns.ParentType & _test.$Test} _test.Test `＠record` The example type.
+     * @typedef {_test.$Test & _ns.ParentType} _test.Test `＠record` The example type.
      */
     /**
      * @suppress {nonStandardJsDocs}

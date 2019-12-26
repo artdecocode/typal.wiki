@@ -8,6 +8,16 @@ __<a name="type-type">`Type`</a>__: A representation of a type.
   <th>Initial</th>
  </tr></thead>
  <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td colSpan="2"><em>new () => <a href="#type-type" title="A representation of a type.">Type</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td colSpan="2">
+   Constructor method.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>name</ins></td>
   <td><em>string</em></td>
   <td rowSpan="3">-</td>

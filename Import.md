@@ -8,6 +8,16 @@ __<a name="type-import">`Import`</a> extends <a href="Type#type-type" title="A r
   <th>Initial</th>
  </tr></thead>
  <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td colSpan="2"><em>new () => <a href="#type-import" title="A representation of an import.">Import</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td colSpan="2">
+   Constructor method.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>import</ins></td>
   <td><em>boolean</em></td>
   <td rowSpan="3"><code>true</code></td>

@@ -8,6 +8,16 @@ __<a name="type-method">`Method`</a> extends <a href="Type#type-type" title="A r
   <th>Initial</th>
  </tr></thead>
  <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td colSpan="2"><em>new () => <a href="#type-method" title="A representation of a type.">Method</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td colSpan="2">
+   Constructor method.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>return</ins></td>
   <td><em>string</em></td>
   <td rowSpan="3"><code>void</code></td>

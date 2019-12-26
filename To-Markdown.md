@@ -31,12 +31,13 @@ __<a name="type-tomarkdownoptions">`ToMarkdownOptions`</a> extends <a href="#typ
  </tr>
  <tr>
   <td rowSpan="3" align="center">preprocessDesc</td>
-  <td colSpan="2"><em>(arg0: string) => string</em></td>
+  <td colSpan="2"><em>(description: string) => string</em></td>
  </tr>
  <tr></tr>
  <tr>
   <td colSpan="2">
-   How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.
+   How to process description. <em>Documentary</em> will strip the triple-backtick code blocks and insert them manually at the end to avoid any transforms in them.<br/>
+   <kbd><strong>description*</strong></kbd> <em><code>string</code></em>: The description to pre-process.
   </td>
  </tr>
 </table>
@@ -73,22 +74,25 @@ __<a name="type-linkingoptions">`LinkingOptions`</a>__: Options for linking.
  </tr>
  <tr>
   <td rowSpan="3" align="center">link</td>
-  <td colSpan="2"><em>(arg0: { link: string, type: <a href="Type#type-type" title="A representation of a type.">!Type</a> }) => string</em></td>
+  <td colSpan="2"><em>(info: { link: string, type: <a href="Type#type-type" title="A representation of a type.">!Type</a> }) => string</em></td>
  </tr>
  <tr></tr>
  <tr>
   <td colSpan="2">
-   The function to get a link to the type. By default, appends <code>#</code> to the generated link, but in case of Wiki generation, <em>Documentary</em> will make sure that types can be linked across pages.
+   The function to get a link to the type. By default, prepends <code>#</code> to the generated link, but in case of <em>Wiki</em> generation, <em>Documentary</em> will make sure that types can be linked across pages.<br/>
+   <kbd><strong>info*</strong></kbd> <em><code>{ link: string, type: <a href="Type#type-type" title="A representation of a type.">!Type</a> }</code></em>: The <code>link</code> is the type name that will be present for anchoring on the page, e.g., <code>type-config</code>. The <code>type</code> is the linked type.
   </td>
  </tr>
  <tr>
   <td rowSpan="3" align="center">nameProcess</td>
-  <td colSpan="2"><em>(arg0: string) => string</em></td>
+  <td colSpan="2"><em>(name: string, odd?: boolean) => string</em></td>
  </tr>
  <tr></tr>
  <tr>
   <td colSpan="2">
-   Preprocessor for the name of the type.
+   Preprocessor for the name of the type. Can be used to include icons.<br/>
+   <kbd><strong>name*</strong></kbd> <em><code>string</code></em>: The name of the type.<br/>
+   <kbd>odd</kbd> <em><code>boolean</code></em> (optional): When creating a table, indicates whether the row is odd or even.
   </td>
  </tr>
 </table>

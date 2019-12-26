@@ -6,6 +6,16 @@ __<a name="type-property">`Property`</a>__: A property of a type.
   <th>Initial</th>
  </tr></thead>
  <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td colSpan="2"><em>new () => <a href="#type-property" title="A property of a type.">Property</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td colSpan="2">
+   Constructor method.
+  </td>
+ </tr>
+ <tr>
   <td rowSpan="3" align="center"><ins>name</ins></td>
   <td><em>string</em></td>
   <td rowSpan="3">-</td>
@@ -159,6 +169,16 @@ __<a name="type-fn">`Fn`</a> extends <a href="#type-property" title="A property 
   <th>Type &amp; Description</th>
   <th>Initial</th>
  </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center"><ins>constructor</ins></td>
+  <td colSpan="2"><em>new () => <a href="#type-fn" title="This is a property of a constructor/interface which is a function.">Fn</a></em></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td colSpan="2">
+   Constructor method.
+  </td>
+ </tr>
  <tr>
   <td rowSpan="3" align="center"><ins>isConstructor</ins></td>
   <td><em>boolean</em></td>
