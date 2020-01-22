@@ -213,7 +213,8 @@ _The result will contain Types and Imports:_
        args: null,
        examples: [],
        file: null,
-       from: 'http' } ] }
+       from: 'http' } ],
+  embeds: [] }
 ```
 
 <p align="center"><a href="#table-of-contents">
@@ -325,7 +326,8 @@ const getFile = async () => {
        args: null,
        examples: [],
        file: null } ],
-  imports: [] }
+  imports: [],
+  embeds: [] }
 ```
 
 <p align="center"><a href="#table-of-contents">
