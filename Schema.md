@@ -1,4 +1,31 @@
-The types can be defined according to the following schema. It consists of the `types`, `type`, `property` and `function` (`fn`) elements.
+The types can be defined according to the following schema. The root element is always `<types>` which generally includes N `<type>` and `<method>` elements. A type can be:
+
+- `<interface>` for interfaces, most suitable to define interfaces of classes.
+- `<constructor>` which is not used much.
+- `<record>` for objects without a class, like configs.
+
+The type will then have N `<prop>` or `<property>` elements each describing a prop. A member of a type which is a function can also be written as `<function>` or `<fn>`.
+
+Additionally, a `<method>` is used to describe exported functions from a packages. Therefore, the meaning of method is that an independent API member, whereas a function is a property of a class (i.e. the reverse traditional meaning).
+
+```js
+export const method = (arg, arg2) => {
+  // this is a method as it's exported by package
+}
+/**
+ * @implements {namespace.Example}
+ */
+class Example {
+  // this is a function as a member of class
+  function() {
+
+  }
+}
+```
+
+We define methods in XML files also, so that [templates](Templates) can be generated.
+
+Finally, an `<embed>` element can be used to automatically include types from the specified locations in the generated typedefs. This is useful for vendoring, when types from 3rd party packages need to be included in package's own types because during compilation, the source code is merged and no dependencies will be installed when consuming the package. Therefore, to preserve types, they need to be embedded. This could be done manually with markers like `/* typal node_modules/@3rdparty/package/types/index.xml` however the `embed` element simplifies the process.
 
 <a name="table-of-contents"></a>
 
@@ -8,6 +35,7 @@ The types can be defined according to the following schema. It consists of the `
   * [Closure Override](#closure-override)
 - [Property](#property)
 - [Import](#import)
+- [Embed](#embed)
 
 # Types
 
@@ -338,7 +366,7 @@ typal('', { verbose: true })
  */
 ```
 </td></tr>
-<tr><td>In standard mode, <em>Typal</em> does not use namespaces.</tr></td>
+<tr><td>In standard mode, <em>Typal</em> does not use namespaces.</td></tr>
 <tr><td>
 
 ```js
@@ -357,5 +385,63 @@ typal('', { verbose: true })
  */
 ```
 </td></tr>
-<tr><td>In <em>Closure</em> mode, <em>Typal</em> adds namespaces so that they will match externs.</tr></td>
+<tr><td>In <em>Closure</em> mode, <em>Typal</em> adds namespaces so that they will match externs.</td></tr>
+</table>
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/3.svg]]
+</a></p>
+
+## Embed
+
+Any additional types that need to be put in the source code can be added with the `<embed>` method. This will generate automatic `/* typal-embed location.xml ...args */` marker in the source code but without a line break, so that it is managed by _Typal_.
+
+```xml
+<embed
+  src="location.xml"
+  path="location.xml"
+  ignore="_ns.Ignored,_ns2.Ignored"
+  closure namespace externs no-supprss>
+</import>
+```
+
+- `src`: the path to the XML file.
+- `path`: alternative attribute name to `src`.
+- `ignore` [_optional_]: comma-separated list of types to ignore.
+- `closure` [_optional_]: generate Closure types.
+- `namespace` [_optional_]: use namespace (VSCode typedefs).
+- `externs` [_optional_]: generate externs.
+
+<table>
+<tr><td>
+
+```xml
+<types>
+  <embed src="example/schema/extends.xml" namespace />
+  <type name="MyType" extends="_test.Test" desc="A custom type.">
+    <prop string name="example">
+      Hello World.
+    </prop>
+  </type>
+</types>
+```
+</td></tr>
+<tr><td>
+
+```js
+/* typal example/schema/embed.xml namespace */
+/**
+ * @typedef {$MyType & _test.Test} MyType A custom type.
+ * @typedef {Object} $MyType A custom type.
+ * @prop {string} example Hello World.
+ */
+/* typal-embed example/schema/extends.xml namespace */
+/**
+ * @typedef {_test.Test} Test `＠record` The example type.
+ * @typedef {_test.$Test & _ns.ParentType} _test.Test `＠record` The example type.
+ * @typedef {Object} _test.$Test `＠record` The example type.
+ * @prop {boolean} [bool] A prop.
+ */
+```
+</td></tr>
 </table>
